@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#153b38">
+  <meta name="description" content="Lịch trình roadtrip miền Trung tự túc, có thể chỉnh sửa và lưu offline.">
+  <title>Roadtrip miền Trung · Lịch trình linh hoạt</title>
+  <style>
+    :root{--ink:#182d2d;--muted:#677b78;--line:#e2e9e4;--bg:#f5f7f4;--paper:#fff;--sage:#e9f3ed;--teal:#0e7772;--teal-deep:#14504d;--yellow:#ffdfab;--orange:#c0692a;--orange-light:#fff3e5;--blue:#eaf3fb;--danger:#a53e3e;--shadow:0 14px 45px rgba(20,56,48,.055);--radius:20px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;font-size:14px;line-height:1.5}button,input,select,textarea{font:inherit}button{cursor:pointer}a{color:inherit}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #8bcac4;outline-offset:2px}button:disabled{cursor:not-allowed;opacity:.38}
+    .site-header{background:#fff;border-bottom:1px solid var(--line);position:relative;z-index:5}.shell{max-width:1460px;margin:auto;padding:0 32px}.head-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:74px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none}.brandmark{display:grid;place-items:center;width:38px;height:38px;border-radius:13px;background:var(--ink);color:white;font-size:21px;font-weight:800;transform:rotate(-6deg)}.brand-label strong{display:block;letter-spacing:-.5px;font-size:18px;line-height:1}.brand-label span{display:block;color:#7a8c86;letter-spacing:2.2px;font-weight:700;font-size:9px;text-transform:uppercase;margin-top:5px}.header-side{display:flex;align-items:center;gap:12px}.save-indicator{font-size:12px;color:#5f7974;white-space:nowrap}.save-indicator::before{content:"";display:inline-block;width:7px;height:7px;background:#54af7d;border-radius:50%;margin-right:7px}.head-action{border:1px solid var(--line);border-radius:10px;background:white;padding:8px 12px;font-weight:650;color:#355550}
+    .hero{position:relative;overflow:hidden;margin-top:27px;background:#173e3b;color:white;border-radius:25px;min-height:245px;display:flex;align-items:stretch;box-shadow:0 20px 45px rgba(26,67,60,.12)}.hero:before{content:"";position:absolute;right:-160px;top:-255px;width:660px;height:660px;border:1px solid rgba(225,250,235,.12);border-radius:50%;box-shadow:0 0 0 75px rgba(255,255,255,.025),0 0 0 165px rgba(255,255,255,.02)}.hero:after{content:"";position:absolute;right:55px;top:-40px;width:355px;height:355px;border:1px dashed rgba(205,237,222,.24);border-radius:50%}.hero-copy{position:relative;z-index:2;padding:38px 46px;max-width:880px}.eyebrow{display:flex;align-items:center;gap:8px;color:#c4dfd4;font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase}.eyebrow:before{content:"";width:22px;height:2px;background:#f4c78f}.hero h1{font-weight:750;letter-spacing:-1.9px;line-height:1.07;font-size:clamp(30px,3.9vw,52px);margin:16px 0 14px}.hero h1 em{font-style:normal;color:#f7ce96}.hero p{max-width:710px;margin:0;color:#d0dfd9;line-height:1.7;font-size:14px}.hero-labels{margin-top:25px;display:flex;flex-wrap:wrap;gap:8px}.hero-labels span{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.2);border-radius:999px;background:rgba(255,255,255,.07);padding:7px 13px;font-weight:650;font-size:12px}.hero-map{position:absolute;right:18px;top:18px;bottom:12px;width:31%;opacity:.87;z-index:1;pointer-events:none}.hero-map svg{width:100%;height:100%}
+    .toolbar{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:24px 0 19px}.btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;border-radius:11px;padding:10px 15px;border:1px solid var(--line);background:white;color:var(--ink);font-size:13px;font-weight:700;white-space:nowrap;transition:background .15s,border-color .15s,transform .12s}.btn:hover{background:#f0f6f3;border-color:#b8d4c7}.btn:active{transform:scale(.98)}.btn.primary{background:var(--teal);border-color:var(--teal);color:white}.btn.primary:hover{background:#095e59}.btn.soft{background:var(--sage);color:var(--teal-deep);border-color:transparent}.btn.warn{color:var(--danger)}.toolbar-gap{flex:1}.tiny-kbd{font-size:11px;color:#889892}.toolbar-note{font-size:12px;color:var(--muted)}
+    .layout{display:grid;grid-template-columns:minmax(260px,310px) minmax(0,1fr);gap:24px;align-items:start;padding-bottom:70px}.sidebar{position:sticky;top:16px;display:grid;gap:15px;max-height:calc(100vh - 28px);overflow:auto;scrollbar-width:thin}.panel{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:21px;box-shadow:var(--shadow)}.panel h3{font-size:14px;margin:0 0 17px;letter-spacing:-.15px}.muted{color:var(--muted)}.kicker{font-size:10px;letter-spacing:1.6px;text-transform:uppercase;color:#8b9d97;font-weight:800}.date-label{display:block;font-weight:700;margin-bottom:7px}.date-input{width:100%;border:1px solid #d5e1d9;border-radius:11px;padding:11px 12px;background:#fbfdfb;color:var(--ink)}.stats{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:16px 0 0}.stat{background:#f4f8f5;border-radius:12px;padding:12px}.stat .n{font-size:24px;line-height:1.2;font-weight:800;letter-spacing:-.9px}.stat .l{color:#738783;font-size:11px;margin-top:4px}.stay-intro{font-size:12px;color:var(--muted);margin:-7px 0 16px}.stay-row{display:flex;gap:8px;align-items:center;padding:10px 0;border-top:1px solid #eef1ee}.stay-name{flex:1;min-width:0}.stay-name strong{font-size:13px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.stay-name small{color:#85958c;font-size:11px}.stepper{display:flex;align-items:center;gap:0;border:1px solid var(--line);border-radius:10px;overflow:hidden}.stepper button{border:0;background:white;width:28px;height:30px;color:var(--teal);font-weight:800;font-size:17px}.stepper button:hover{background:var(--sage)}.stepper span{min-width:24px;text-align:center;font-weight:700;font-size:13px}.side-callout{background:#edf8f3;border-color:#d4e9df}.side-callout.alert{background:#fff6ed;border-color:#f0dbc7}.callout-h{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:800;margin-bottom:7px}.side-callout p{margin:0;font-size:12px;line-height:1.65;color:#546961}.side-callout.alert p{color:#805f48}.hint{font-size:11px;color:#82918a;margin:10px 0 0}.side-list{margin:0;padding-left:17px;font-size:12px;color:#5e716b}.side-list li+li{margin-top:8px}.side-list b{color:#305248}.side-footer{font-size:11px;color:#84928b;padding:0 7px 10px;line-height:1.6}
+    .main-content{min-width:0}.section-top{display:flex;align-items:flex-end;justify-content:space-between;gap:15px;margin:4px 0 15px}.section-top h2{font-size:24px;letter-spacing:-.75px;margin:4px 0}.section-top p{margin:0;font-size:12px;color:var(--muted)}.route-pills{display:flex;align-items:center;gap:6px;overflow-x:auto;padding:4px 0 17px;scrollbar-width:thin;white-space:nowrap}.route-pills a{display:inline-flex;align-items:center;gap:7px;border:1px solid #deebe4;border-radius:999px;background:#fff;text-decoration:none;padding:7px 12px;font-size:12px;font-weight:700}.route-pills a:hover{background:#ecf7ef}.route-pills .arrow{color:#9dada3}.route-pills .route-night{background:var(--sage);color:#367763;border-radius:99px;padding:0 7px;font-size:10px}.banner{display:flex;align-items:center;gap:10px;background:#fffaee;border:1px solid #eddcbd;color:#775d37;border-radius:14px;padding:12px 15px;margin-bottom:17px;font-size:12px;line-height:1.5}.banner svg{flex:none}.banner b{color:#6d4b26}
+    .day-card{border:1px solid #dfe8e2;border-radius:20px;background:#fff;box-shadow:var(--shadow);margin-bottom:19px;overflow:hidden;scroll-margin-top:16px}.day-head{display:flex;gap:14px;padding:21px 22px 17px;align-items:flex-start;background:linear-gradient(115deg,#fff 65%,#f7faf7)}.date-tile{width:70px;flex:none;border-radius:13px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#eaf3ef;color:#27645b;padding:10px 5px;text-align:center}.date-tile .weekday{font-size:10px;font-weight:800;letter-spacing:.1px;text-transform:uppercase}.date-tile .bigdate{font-weight:850;letter-spacing:-1px;font-size:22px;line-height:1.2;margin:2px 0}.date-tile .daynum{font-size:10px;font-weight:700}.date-tile.festival{background:#fff1d8;color:#a45d1d}.day-meta{flex:1;min-width:0}.day-title-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.day-meta h3{font-size:19px;margin:1px 0 5px;line-height:1.25;letter-spacing:-.55px}.day-route{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:12px;color:#5e776e;font-weight:650}.dot{width:4px;height:4px;border-radius:50%;background:#afc3b7;display:inline-block}.pill{display:inline-flex;align-items:center;gap:5px;border-radius:100px;background:#eff4f1;color:#527065;font-size:10px;padding:4px 9px;font-weight:750}.pill.festival{background:#fff0db;color:#b16a2a}.day-description{font-size:12px;color:#71837b;margin:9px 0 0}.day-tools{display:flex;gap:5px;flex-wrap:wrap;justify-content:flex-end}.iconbtn{border:1px solid #e4ebe6;background:white;color:#58766b;min-width:31px;height:31px;border-radius:9px;font-size:14px;display:inline-flex;align-items:center;justify-content:center;padding:0 6px}.iconbtn:hover{background:#eaf4ed;color:#195e56}.iconbtn.danger:hover{background:#fff1f0;color:#ad4141}.day-controls{border-top:1px solid #edf1ed;border-bottom:1px solid #edf1ed;padding:10px 22px;display:flex;gap:10px;align-items:center;justify-content:space-between;background:#fcfdfc;flex-wrap:wrap}.start-time{display:flex;gap:8px;align-items:center;font-size:12px;color:#647a70}.start-time strong{color:#355349}.start-time input{border:1px solid #dbe7df;background:white;border-radius:8px;padding:5px 8px;color:#284940;font-weight:750}.duration-summary{font-size:11px;color:#778e83}
+    .activities{padding:9px 21px 6px}.activity{display:grid;grid-template-columns:106px 35px minmax(0,1fr) auto;gap:9px;align-items:start;padding:13px 0;position:relative}.activity:not(:last-child){border-bottom:1px solid #edf1ec}.activity .times{padding-top:4px;color:#526f63;font-size:12px;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}.activity .times small{display:block;font-size:10px;color:#9aac9f;font-weight:550}.activity-icon{height:32px;width:32px;border-radius:10px;display:grid;place-items:center;font-size:15px;background:#ecf4ef}.activity-icon.drive{background:#eaf2fa}.activity-icon.food{background:#fff2e1}.activity-icon.event{background:#fff0db}.activity-icon.rest{background:#f0f1f3}.activity-info{min-width:0}.activity-name{font-weight:750;font-size:13px;line-height:1.45;overflow-wrap:anywhere}.activity-note{font-size:11.5px;color:#76867e;margin-top:3px;line-height:1.55;overflow-wrap:anywhere}.activity-flags{display:flex;gap:5px;flex-wrap:wrap;margin-top:6px}.activity-flags span{font-size:10px;color:#687f72;background:#f3f6f3;border-radius:4px;padding:2px 6px}.activity-flags .must{color:#916327;background:#fff1d9}.activity-flags .fixed{color:#3672a1;background:#eaf4fc}.activity-flags .risk{color:#b3403f;background:#fff0ed}.activity-flags .km{color:#52748f;background:#ebf2f9}.activity-actions{display:flex;gap:4px;align-items:center;justify-content:flex-end;flex-wrap:wrap;max-width:230px}.activity-actions .minute{display:flex;gap:0;align-items:center;border:1px solid #e3eae4;border-radius:8px;overflow:hidden;margin-right:4px}.activity-actions .minute button{height:29px;min-width:25px;border:0;background:white;color:#327569;font-weight:800}.activity-actions .minute button:hover{background:#e6f5ef}.activity-actions .minute span{white-space:nowrap;min-width:38px;text-align:center;font-size:11px;font-weight:750;color:#5c7268}.activity-actions .iconbtn{min-width:28px;height:29px;border-radius:7px;font-size:12px}.day-bottom{border-top:1px solid #eef1ee;padding:13px 21px;display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#fff}.day-bottom .btn{padding:8px 11px;font-size:11px}.day-bottom .day-footnote{color:#89998f;font-size:11px}.empty-state{border:2px dashed #d4e2d8;border-radius:20px;padding:40px;text-align:center;color:#758a7d;background:white}.empty-state b{display:block;color:#3c6253;margin:8px 0}
+    .footer{max-width:1460px;margin:0 auto 30px;padding:15px 32px;border-top:1px solid #e1e8e2;color:#8da097;font-size:11px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+    .modal-cover{position:fixed;inset:0;background:rgba(10,32,29,.56);z-index:30;display:flex;align-items:center;justify-content:center;padding:18px;backdrop-filter:blur(4px)}.modal-cover[hidden]{display:none}.modal{width:min(100%,620px);max-height:min(90vh,850px);background:#fff;border-radius:20px;overflow:auto;box-shadow:0 25px 120px rgba(0,0,0,.22)}.modal-top{padding:22px 25px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}.modal-top h2{margin:0;font-size:21px;letter-spacing:-.6px}.modal-body{padding:23px 25px}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.formfield{display:flex;flex-direction:column;gap:6px}.formfield.full{grid-column:1/-1}.formfield label{font-weight:750;font-size:12px;color:#405d50}.formfield input,.formfield select,.formfield textarea{width:100%;min-width:0;border-radius:10px;border:1px solid #d8e4db;background:#fbfdfb;padding:11px 12px;color:#223d33}.formfield textarea{min-height:74px;resize:vertical}.modal-actions{padding:17px 25px;border-top:1px solid var(--line);display:flex;justify-content:flex-end;gap:9px;background:#fcfdfc}.modal-help{color:#82958a;font-size:11px;margin:3px 0 0}.checkboxlabel{display:flex;gap:10px;align-items:center;font-size:13px}.checkboxlabel input{width:17px;height:17px;accent-color:#0e7772}.toast{position:fixed;right:22px;bottom:22px;max-width:360px;z-index:50;background:#1b4842;color:#fff;border-radius:13px;padding:13px 17px;box-shadow:0 16px 38px rgba(0,0,0,.19);font-weight:650;font-size:13px;opacity:0;pointer-events:none;transform:translateY(12px);transition:opacity .2s,transform .2s}.toast.show{opacity:1;transform:translateY(0)}.footnote-star{font-weight:bold;color:#a96f26}
+    @media (max-width:1120px){.shell{padding:0 20px}.hero-copy{padding:32px}.hero-map{width:32%;opacity:.45}.layout{grid-template-columns:255px minmax(0,1fr);gap:15px}.day-head{padding:18px 15px}.day-tools{width:100%;justify-content:flex-start;margin-left:82px}.activity{grid-template-columns:91px 30px minmax(0,1fr);gap:7px}.activity-actions{grid-column:3;justify-content:flex-start;max-width:none}.activities{padding:7px 15px}.day-controls{padding:10px 15px}}
+    @media (max-width:790px){.head-inner{min-height:65px}.header-side .save-indicator{display:none}.shell{padding:0 14px}.hero{margin-top:15px;min-height:215px;border-radius:18px}.hero-copy{padding:26px 24px}.hero-map{opacity:.18;width:50%}.hero h1{letter-spacing:-1.2px}.hero-labels{margin-top:20px}.toolbar{gap:7px;margin:17px 0}.toolbar .btn{font-size:12px;padding:9px 11px}.toolbar-gap{display:none}.toolbar-note{flex-basis:100%}.layout{display:flex;flex-direction:column;gap:20px}.sidebar{position:static;max-height:none;overflow:visible;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}.sidebar .panel:nth-child(2){grid-column:2;grid-row:1}.sidebar .panel:nth-child(n+3){grid-column:span 2}.panel{padding:17px}.main-content{width:100%}.section-top h2{font-size:21px}.route-pills{padding-bottom:13px}.footer{padding:18px 14px}}
+    @media (max-width:520px){.head-action{display:none}.brand-label strong{font-size:16px}.hero{min-height:235px}.hero-copy{padding:25px 21px}.hero h1{font-size:31px}.hero p{font-size:12px}.hero-labels span{font-size:11px}.sidebar{display:flex;flex-direction:column}.sidebar .panel{width:100%}.stat .n{font-size:23px}.day-head{display:grid;grid-template-columns:63px minmax(0,1fr);column-gap:12px;padding:15px}.date-tile{width:63px}.day-meta h3{font-size:17px}.day-tools{grid-column:1/-1;margin:1px 0 0}.day-description{font-size:11px}.day-route{font-size:11px}.activities{padding:4px 12px}.activity{grid-template-columns:76px 29px minmax(0,1fr);gap:7px;padding:12px 0}.activity .times{font-size:11px}.activity-name{font-size:12.5px}.activity-note{font-size:11px}.activity-actions{grid-column:3;margin-top:3px}.day-controls{padding:10px 12px}.day-bottom{padding:11px 12px}.modal-top,.modal-body,.modal-actions{padding:17px}.formgrid{grid-template-columns:1fr;gap:12px}.formfield.full{grid-column:1}.modal{max-height:92vh}.toast{left:10px;right:10px;bottom:10px}}
+    @media print{@page{size:A4;margin:13mm}body{font-size:11px;background:white;color:#000}.shell{padding:0}.site-header,.toolbar,.sidebar,.day-tools,.activity-actions,.day-bottom,.start-time input,.footer,.btn,.banner{display:none!important}.hero{box-shadow:none;margin:0 0 15px;background:#eaf0ec!important;color:#000;min-height:auto;border:1px solid #cbd8cf;border-radius:8px;print-color-adjust:exact;-webkit-print-color-adjust:exact}.hero-copy{padding:18px 20px}.hero h1{font-size:26px;margin:7px 0}.hero h1 em{color:#436e61}.hero p,.eyebrow{color:#36574a}.hero-labels span{color:#25483e;border:1px solid #a8bdb1;background:transparent}.hero-map{display:none}.layout{display:block}.section-top{margin:0 0 5px}.section-top h2{font-size:16px}.route-pills{margin:0 0 12px;overflow:visible;flex-wrap:wrap}.route-pills a{padding:3px 7px;font-size:9px}.day-card{break-inside:avoid;page-break-inside:avoid;border:1px solid #d9e2da;border-radius:8px;box-shadow:none;margin-bottom:12px}.day-head{padding:10px;gap:10px}.day-meta h3{font-size:16px}.date-tile{width:54px;border-radius:6px;padding:6px}.date-tile .bigdate{font-size:18px}.day-controls{padding:5px 10px}.activities{padding:0 10px}.activity{grid-template-columns:74px 20px 1fr;padding:5px 0}.activity-icon{width:20px;height:20px;font-size:11px}.activity .times{font-size:10px}.activity-name{font-size:11px}.activity-note{font-size:9px}.activity-flags{margin-top:2px}.activity-flags span{font-size:8px}.day-description{font-size:10px}.start-time{font-size:10px}.start-time strong{display:inline}.duration-summary{font-size:10px}}
+  </style>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Roadtrip">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icon.svg">
+  <meta property="og:title" content="Roadtrip miền Trung · 26/12/2026 – 02/01/2027">
+  <meta property="og:description" content="Lịch trình roadtrip linh hoạt từ Hà Nội tới Đà Nẵng và quay về qua miền Trung. Chỉnh sửa theo ngày, hoạt động và thời lượng.">
+</head>
+<body>
+<header class="site-header"><div class="shell head-inner">
+  <a href="#" class="brand" aria-label="Đầu trang"><span class="brandmark" aria-hidden="true">↗</span><span class="brand-label"><strong>WAYPOINT</strong><span>SELF-GUIDED ROADTRIP</span></span></a>
+  <div class="header-side"><span id="saveStatus" class="save-indicator">Lưu tự động trên thiết bị</span><button class="head-action" data-action="scroll-timeline">Xem lịch trình ↗</button></div>
+</div></header>
+<main class="shell">
+<section class="hero" aria-labelledby="mainTitle">
+  <div class="hero-copy">
+    <div class="eyebrow">KẾ HOẠCH GIA ĐÌNH · CHỈNH SỬA TỰ DO</div>
+    <h1 id="mainTitle">Đi thật xa. <em>Ở lại thật lâu</em><br>nơi mình thích.</h1>
+    <p>Roadtrip miền Trung · Tự quyết định ở đâu, bao lâu, ăn gì và đi lúc mấy giờ. Mọi ngày phía sau tự động dịch khi bạn thay đổi kế hoạch.</p>
+    <div class="hero-labels"><span>🚙 Hà Nội → Miền Trung → Hà Nội</span><span id="heroDates">26/12/2026 – 02/01/2027</span><span id="heroDuration">8 ngày · 7 đêm</span></div>
+  </div>
+  <div class="hero-map" aria-hidden="true"><svg viewBox="0 0 400 280" fill="none"><path d="M260 -20C380 55 80 88 225 153S270 236 390 288" stroke="#a9dec8" stroke-width="2.5" stroke-dasharray="7 9"/><g fill="#f6d5a3" stroke="#173e3b" stroke-width="6"><circle cx="258" cy="24" r="9"/><circle cx="157" cy="85" r="9"/><circle cx="223" cy="151" r="9"/><circle cx="312" cy="214" r="9"/><circle cx="368" cy="270" r="9"/></g><g fill="#cde7d6" font-family="sans-serif" font-size="12" font-weight="700"><text x="281" y="28">HÀ NỘI</text><text x="85" y="65">VINH</text><text x="241" y="147">HUẾ</text><text x="228" y="198">HỘI AN</text><text x="271" y="251">ĐÀ NẴNG</text></g></svg></div>
+</section>
+<div class="toolbar" role="toolbar" aria-label="Thao tác kế hoạch">
+  <button class="btn primary" data-action="add-day-end">＋ Thêm ngày</button>
+  <button class="btn soft" data-action="export-html">↓ Xuất HTML đã chỉnh</button>
+  <button class="btn" data-action="export">↓ Sao lưu JSON</button>
+  <button class="btn" data-action="import">↑ Nhập kế hoạch</button>
+  <button class="btn" data-action="copy">⧉ Sao chép tóm tắt</button>
+  <button class="btn" data-action="print">▣ In / PDF</button>
+  <span class="toolbar-gap"></span><button class="btn warn" data-action="reset">↺ Về lịch gốc</button>
+  <input type="file" id="importFile" accept=".json,application/json" hidden>
+</div>
+<div class="layout">
+  <aside class="sidebar" aria-label="Tổng quan và điều chỉnh">
+    <section class="panel">
+      <h3>✳ Thiết lập chuyến đi</h3>
+      <label class="date-label" for="startDate">Ngày khởi hành</label>
+      <input class="date-input" id="startDate" type="date" value="2026-12-26">
+      <p class="hint">Đổi ngày này sẽ tự dời toàn bộ lịch.</p>
+      <div class="stats">
+        <div class="stat"><div id="statDays" class="n">8</div><div class="l">Ngày đi</div></div>
+        <div class="stat"><div id="statNights" class="n">7</div><div class="l">Đêm lưu trú</div></div>
+        <div class="stat"><div id="statKm" class="n">1.9k</div><div class="l">Km dự tính*</div></div>
+        <div class="stat"><div id="statEnd" class="n" style="font-size:19px">02/01</div><div class="l">Ngày về</div></div>
+      </div>
+      <p class="hint">*Quãng đường do bạn ước lượng, không phải chỉ dẫn GPS.</p>
+    </section>
+    <section class="panel">
+      <h3>⌂ Số đêm ở mỗi nơi</h3>
+      <p class="stay-intro">Bấm + để ở thêm một đêm, hoặc − để rút ngắn. Các ngày phía sau sẽ dịch tự động.</p>
+      <div id="stays"></div>
+      <p class="hint">Muốn bỏ hẳn một điểm đến? Có thể xóa/sửa ngày tương ứng ở lịch bên phải.</p>
+    </section>
+    <section id="countdownAlert" class="panel side-callout"></section>
+    <section class="panel">
+      <h3>☁ Lưu ý theo mùa & lái xe</h3>
+      <ul class="side-list"><li><b>Nghỉ lái xe:</b> khoảng 150–200 km hoặc 2 giờ/lần. Không cố chạy đủ km nếu mệt.</li><li><b>Cuối tháng 12:</b> Huế và Hội An có thể mưa; ưu tiên lịch có phương án trong nhà.</li><li><b>Phong Nha:</b> hang động và đường vào phụ thuộc mưa, ngập.</li><li><b>Countdown Vinh:</b> pháo hoa mới ở mức dự kiến, cần kiểm tra lịch chính thức.</li><li><b>Điều chỉnh tuyến:</b> tự kiểm tra lại đường, số km và lối vào trạm nghỉ sau khi đổi điểm đến.</li></ul>
+    </section>
+    <p class="side-footer">Dữ liệu lưu trong trình duyệt của thiết bị này, không đồng bộ qua các máy. Dùng <b>Xuất HTML đã chỉnh</b> để gửi cả trang lịch trình hiện tại cho người thân. <b>Sao lưu JSON</b> để có thể nhập lại và tiếp tục chỉnh sửa trên thiết bị khác.</p>
+  </aside>
+  <section class="main-content" id="timeline" aria-label="Lịch trình theo ngày">
+    <div class="section-top"><div><div class="kicker">YOUR ROUTE / KẾ HOẠCH SỐNG</div><h2>Lịch trình từng ngày</h2><p>Chỉnh thời lượng, đổi thứ tự, thêm ngày nghỉ hoặc thay quán ăn trực tiếp bên dưới.</p></div></div>
+    <div id="routePills" class="route-pills" aria-label="Tuyến đường"></div>
+    <div class="banner"><span aria-hidden="true" style="font-size:18px">💡</span><div><b>Mẹo dùng:</b> Thời gian mỗi hoạt động sẽ tự tính nối tiếp; mục có <b>giờ cố định</b> (như Countdown 21:00) giữ nguyên giờ và cảnh báo nếu các hoạt động trước bị trễ. Dùng ↑ ↓ để sắp xếp lại thứ tự.</div></div>
+    <div id="dayList"></div>
+  </section>
+</div>
+</main>
+<footer class="footer"><span>WAYPOINT · Kế hoạch cá nhân, có thể hoạt động offline. Không gửi thông tin lên máy chủ.</span><span>Dữ liệu tuyến và giờ di chuyển mang tính tham khảo · Vui lòng ưu tiên an toàn.</span></footer>
+<div class="modal-cover" id="modalCover" hidden role="presentation">
+  <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-top"><h2 id="modalTitle">Chỉnh sửa</h2><button class="iconbtn" data-action="close-modal" aria-label="Đóng">✕</button></div>
+    <form id="editForm"><div class="modal-body" id="modalBody"></div><div class="modal-actions"><button class="btn" type="button" data-action="close-modal">Hủy</button><button class="btn primary" type="submit">Lưu thay đổi</button></div></form>
+  </section>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+'use strict';
+const STORE='waypoint-roadtrip-v2-2026';
+const embeddedPlan=document.getElementById('embeddedPlan');
+const planStorageKey=embeddedPlan?.dataset.key?`${STORE}-${embeddedPlan.dataset.key}`:STORE;
+const DATE_FIXED='2026-12-31';
+const CATEGORIES={drive:['🚙','Di chuyển'],rest:['☕','Dừng nghỉ'],food:['🍜','Ăn uống'],visit:['📍','Tham quan'],hotel:['🛏️','Nghỉ ngơi'],event:['🎆','Sự kiện']};
+let uid=0;const makeId=()=>`p${Date.now().toString(36)}${(++uid).toString(36)}`;
+const act=(title,kind,duration,km=0,place='',note='',extra={})=>({id:makeId(),title,kind,duration,km,place,note,must:false,fixedTime:'',...extra});
+const day=(title,from,to,overnight,start,km,summary,activities)=>({id:makeId(),title,from,to,overnight,start,km,summary,activities});
+function seed(){return {version:2,startDate:'2026-12-26',days:[
+ day('Tiến thẳng về Đà Nẵng','Hà Nội','Đà Nẵng','Đà Nẵng','04:30',775,'Ngày lái dài nhất; chỉ tiếp tục nếu đủ sức và đường an toàn.',[
+  act('Lái Hà Nội → trạm nghỉ Thanh Hóa','drive',180,185,'Trạm Mai Sơn – QL45','Quãng đường và giờ chỉ ước tính; cần kiểm tra lối vào theo chiều Nam.'),
+  act('Nghỉ sáng, ăn nhẹ, đổi người lái','rest',30,0,'Thanh Hóa','Nhà vệ sinh, uống nước và đi lại vận động.'),
+  act('Lái về trạm khu vực Nghệ An','drive',105,110,'Nghi Sơn – Diễn Châu','Kiểm tra tình trạng trạm, không mặc định có cây xăng.'),
+  act('Dừng vệ sinh và nghỉ mắt','rest',25,0,'Nghệ An'),
+  act('Lái đến khu vực Hà Tĩnh','drive',105,110,'Hà Tĩnh'),
+  act('Ăn trưa, nghỉ dài','food',60,0,'Hà Tĩnh','Ưu tiên nơi có chỗ đỗ xe, vệ sinh sạch.'),
+  act('Di chuyển về Quảng Trị','drive',170,175,'Quảng Trị'),
+  act('Nghỉ giải lao trước chặng cuối','rest',25,0,'Quảng Trị'),
+  act('Chặng cuối tới Đà Nẵng','drive',210,195,'Đà Nẵng','Đi qua hầm Hải Vân nếu thời tiết xấu.'),
+  act('Nhận phòng và ăn tối','hotel',90,0,'Đà Nẵng','Không bắt buộc đi chơi tối đầu tiên.')]),
+ day('Một ngày khám phá Đà Nẵng','Đà Nẵng','Đà Nẵng','Đà Nẵng','09:00',35,'Ưu tiên hoạt động trong nhà nếu có mưa.',[
+  act('Tham quan Bảo tàng Điêu khắc Chăm','visit',120,0,'Bảo tàng Điêu khắc Chăm, Đà Nẵng'),
+  act('Ăn bánh xèo, nem lụi','food',80,0,'Bánh xèo Bà Dưỡng, Đà Nẵng'),
+  act('Về nghỉ trưa','hotel',140,0,'Đà Nẵng'),
+  act('Bán đảo Sơn Trà – chùa Linh Ứng','visit',130,25,'Chùa Linh Ứng Sơn Trà','Tùy thời tiết; mưa lớn thì bỏ qua.'),
+  act('Ăn tối / dạo sông Hàn','food',140,0,'Sông Hàn, Đà Nẵng'),
+  act('Thời gian tự do và di chuyển đến cầu Rồng','rest',100,0,'Cầu Rồng, Đà Nẵng'),
+  act('Xem cầu Rồng phun lửa (nếu hoạt động)','event',50,0,'Cầu Rồng, Đà Nẵng','Thường 21:00 cuối tuần; kiểm tra lịch trước khi tới.',{fixedTime:'21:00'})]),
+ day('Phố cổ Hội An và food tour','Đà Nẵng','Hội An','Hội An','08:30',35,'Đi bộ trong phố cổ; tránh hoạt động sông nếu mưa lớn/ngập.',[
+  act('Đi từ Đà Nẵng đến Hội An','drive',60,35,'Hội An'),
+  act('Ăn bánh mì Hội An','food',45,0,'Bánh mì Phượng, Hội An'),
+  act('Dạo phố cổ, Chùa Cầu, nhà cổ','visit',115,0,'Phố cổ Hội An','Gửi ô tô ở bãi hợp lệ, đi bộ.'),
+  act('Ăn trưa cơm gà','food',70,0,'Cơm gà Bà Nga, Hội An'),
+  act('Nhận phòng, nghỉ trưa','hotel',160,0,'Hội An'),
+  act('Cà phê, khám phá ngõ phố','visit',90,0,'Phố cổ Hội An'),
+  act('Thử cao lầu','food',75,0,'Cao lầu Dì Hát, Hội An'),
+  act('Ngắm đèn lồng sông Hoài','visit',90,0,'Bờ sông Hoài, Hội An','Chỉ đi thuyền khi điều kiện an toàn.')]),
+ day('Hội An → Huế, về miền di sản','Hội An','Huế','Huế','08:00',130,'Đường qua hầm Hải Vân, có thể ngắm Lăng Cô nếu trời thuận.',[
+  act('Ăn sáng và trả phòng','food',50,0,'Hội An'),
+  act('Đi Huế qua hầm Hải Vân','drive',155,130,'Huế','Dừng Lăng Cô nếu trời khô ráo.'),
+  act('Ăn trưa cơm niêu','food',80,0,'Cơm niêu Chạn, Huế'),
+  act('Gửi đồ, nghỉ ngắn','hotel',40,0,'Huế'),
+  act('Tham quan Đại Nội','visit',135,0,'Đại Nội Huế','Có thể rút ngắn nếu trời mưa.'),
+  act('Chùa Thiên Mụ','visit',80,0,'Chùa Thiên Mụ, Huế','Tham quan nếu thời tiết cho phép.'),
+  act('Bánh ép, nem lụi hoặc bún bò','food',80,0,'Trung tâm Huế')]),
+ day('Huế → Động Thiên Đường → Đồng Hới','Huế','Đồng Hới','Đồng Hới','06:45',290,'Động Thiên Đường chỉ đi khi có thông tin mở cửa, đường an toàn.',[
+  act('Ăn sáng bún bò Huế','food',50,0,'Bún bò Mệ Kéo, Huế'),
+  act('Lái từ Huế về phía Quảng Trị','drive',145,155,'Quảng Trị'),
+  act('Dừng nghỉ, vệ sinh','rest',25,0,'Quảng Trị'),
+  act('Di chuyển đến động Thiên Đường','drive',85,85,'Động Thiên Đường, Phong Nha'),
+  act('Ăn trưa gần khu tham quan','food',65,0,'Phong Nha'),
+  act('Tham quan động Thiên Đường','visit',180,0,'Động Thiên Đường, Phong Nha','Hoạt động tùy thời tiết; có đường đi bộ/bậc thang.'),
+  act('Di chuyển về Đồng Hới','drive',65,50,'Đồng Hới'),
+  act('Nhận phòng, ăn bánh lọc/đặc sản','hotel',120,0,'Đồng Hới')]),
+ day('Vũng Chùa → Quê Bác → Countdown Vinh','Đồng Hới','Vinh','Vinh','07:00',330,'Ngày quan trọng: dâng hương, về nguồn và đón giao thừa.',[
+  act('Ăn sáng cháo canh Đồng Hới','food',35,0,'Đồng Hới'),
+  act('Đi Vũng Chùa – Đảo Yến','drive',80,75,'Vũng Chùa, Quảng Trị'),
+  act('Viếng mộ Đại tướng Võ Nguyên Giáp','visit',70,0,'Mộ Đại tướng Võ Nguyên Giáp, Vũng Chùa','Ưu tiên giữ điểm này khi thay đổi lịch; xác nhận giờ thăm viếng.',{must:true}),
+  act('Di chuyển đến điểm ăn trưa Hà Tĩnh','drive',125,125,'Cẩm Xuyên, Hà Tĩnh'),
+  act('Ăn trưa và nghỉ','food',65,0,'Hà Tĩnh'),
+  act('Đi Nam Đàn – Nghệ An','drive',95,100,'Kim Liên, Nam Đàn, Nghệ An'),
+  act('Thăm quê ngoại Hoàng Trù và Làng Sen','visit',100,0,'Khu di tích Kim Liên, Nam Đàn','Ưu tiên giữ điểm này; xác nhận giờ thăm viếng.',{must:true}),
+  act('Di chuyển về thành phố Vinh','drive',40,30,'Vinh, Nghệ An'),
+  act('Nhận phòng, ăn súp lươn, nghỉ ngơi','hotel',150,0,'Quanh Quảng trường Hồ Chí Minh, Vinh'),
+  act('Countdown tại Quảng trường Hồ Chí Minh','event',200,0,'Quảng trường Hồ Chí Minh, Vinh','21:00–00:20, pháo hoa tầm cao mới là KẾ HOẠCH DỰ KIẾN, chưa xác nhận cuối cùng.',{fixedTime:'21:00',must:false})]),
+ day('Vinh → Ninh Bình, nghỉ sau giao thừa','Vinh','Ninh Bình','Ninh Bình','11:30',220,'Khởi hành muộn, tránh lái xe khi thiếu ngủ.',[
+  act('Di chuyển về phía Bắc','drive',160,165,'Thanh Hóa'),
+  act('Nghỉ giải lao','rest',25,0,'Thanh Hóa'),
+  act('Lái tiếp đến Ninh Bình','drive',50,55,'Ninh Bình'),
+  act('Nhận phòng và nghỉ','hotel',120,0,'Ninh Bình'),
+  act('Ăn tối nhẹ, khám phá tùy sức','food',80,0,'Ninh Bình')]),
+ day('Tràng An → Hà Nội, kết thúc chuyến đi','Ninh Bình','Hà Nội','', '08:30',105,'Có thể bỏ tham quan và về Hà Nội sớm nếu thời tiết xấu.',[
+  act('Tham quan Tràng An nếu trời đẹp','visit',180,0,'Khu du lịch sinh thái Tràng An, Ninh Bình','Tour thuyền phụ thuộc thời tiết và sức khỏe.'),
+  act('Ăn trưa dê núi, cơm cháy','food',90,0,'Ninh Bình'),
+  act('Lái xe về Hà Nội','drive',120,105,'Hà Nội')])
+]};}
+const clone=o=>JSON.parse(JSON.stringify(o));
+function normalize(raw){if(!raw||!Array.isArray(raw.days)||raw.days.length>100||raw.days.length<1)throw Error('Định dạng kế hoạch không hợp lệ hoặc quá nhiều ngày.');if(!/^\d{4}-\d{2}-\d{2}$/.test(raw.startDate||''))throw Error('Ngày khởi hành không hợp lệ.');return {version:2,startDate:raw.startDate,days:raw.days.map(d=>{if(!d||!Array.isArray(d.activities)||d.activities.length>100)throw Error('Dữ liệu ngày không hợp lệ.');return {id:String(d.id||makeId()),title:String(d.title||'Ngày tự do').slice(0,180),from:String(d.from||'').slice(0,100),to:String(d.to||'').slice(0,100),overnight:String(d.overnight||'').slice(0,100),start:/^\d{2}:\d{2}$/.test(d.start||'')?d.start:'08:00',km:Math.max(0,Math.min(5000,Number(d.km)||0)),summary:String(d.summary||'').slice(0,750),activities:d.activities.map(a=>({id:String(a.id||makeId()),title:String(a.title||'Hoạt động').slice(0,180),kind:CATEGORIES[a.kind]?a.kind:'visit',duration:Math.max(5,Math.min(1440,Number(a.duration)||30)),km:Math.max(0,Math.min(2000,Number(a.km)||0)),place:String(a.place||'').slice(0,240),note:String(a.note||'').slice(0,1000),must:Boolean(a.must),fixedTime:/^([01]\d|2[0-3]):[0-5]\d$/.test(a.fixedTime||'')?a.fixedTime:''}))};})};}
+let state;
+try{const saved=localStorage.getItem(planStorageKey);state=saved?normalize(JSON.parse(saved)):(embeddedPlan?normalize(JSON.parse(embeddedPlan.textContent)):seed());}catch(e){try{state=embeddedPlan?normalize(JSON.parse(embeddedPlan.textContent)):seed()}catch(again){state=seed()}}
+let dialogContext=null,toastTimer=0,draggingDay=null;
+const el=id=>document.getElementById(id);
+const esc=v=>String(v??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const attr=v=>esc(v);
+const addDays=(str,n)=>{const d=new Date(str+'T12:00:00');d.setDate(d.getDate()+n);return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;};
+const formatDate=s=>{const [y,m,d]=s.split('-');return `${d}/${m}/${y}`};
+const shortDate=s=>{const [y,m,d]=s.split('-');return `${d}/${m}`};
+const weekdays=['CN','Thứ Hai','Thứ Ba','Thứ Tư','Thứ Năm','Thứ Sáu','Thứ Bảy'];
+const week=s=>weekdays[new Date(s+'T12:00:00').getDay()];
+const mins=s=>{const [h,m]=String(s).split(':').map(Number);return (h||0)*60+(m||0)};
+const fmtMin=n=>`${String(Math.floor(((n%1440)+1440)%1440/60)).padStart(2,'0')}:${String(((n%1440)+1440)%1440%60).padStart(2,'0')}${n>=1440?' +1':''}`;
+const fmtRange=(a,b)=>`${fmtMin(a)} – ${fmtMin(b)}`;
+const fmtDur=n=>n>=60?`${Math.floor(n/60)}g${n%60?` ${n%60}p`:''}`:`${n}p`;
+function save(){try{localStorage.setItem(planStorageKey,JSON.stringify(state));el('saveStatus').textContent='Đã tự lưu trên thiết bị';}catch(e){el('saveStatus').textContent='Chưa lưu được · hãy xuất JSON';}}
+function notify(message){el('toast').textContent=message;el('toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el('toast').classList.remove('show'),2900)}
+function commit(message){save();render();if(message)notify(message)}
+function findDay(id){return state.days.find(d=>d.id===id)}
+function findActivity(did,aid){return findDay(did)?.activities.find(a=>a.id===aid)}
+function stayGroups(){const out=[];for(let i=0;i<state.days.length;i++){const n=state.days[i].overnight;if(!n)continue;let last=out[out.length-1];if(last&&last.name===n&&last.last===i-1){last.nights++;last.last=i;}else{out.push({name:n,nights:1,first:i,last:i});}}return out}
+function clock(dayObj){let cursor=mins(dayObj.start);const acts=[];let excess=false,kmSinceRest=0;for(const a of dayObj.activities){let start=cursor,collision=false;if(a.fixedTime){const target=mins(a.fixedTime);start=target;if(start<cursor){collision=true;excess=true;} }if(a.kind==='drive')kmSinceRest+=a.km;const risk=a.kind==='drive'&&kmSinceRest>200;if(a.kind!=='drive'&&a.duration>=15)kmSinceRest=0;acts.push({start,end:start+a.duration,collision,risk});cursor=Math.max(cursor,start+a.duration);}return {acts,end:cursor,excess};}
+function countdownState(){
+  const vinh=state.days.map((d,i)=>({d,i,date:addDays(state.startDate,i)})).filter(x=>x.d.overnight.toLowerCase().includes('vinh'));
+  const countdown=state.days.findIndex(d=>d.activities.some(a=>/countdown|giao thừa/i.test(a.title)));
+  if(!vinh.length)return {good:false,msg:'Không có đêm nghỉ tại Vinh. Hãy thêm/chỉnh ngày nếu muốn đón giao thừa tại đây.'};
+  const correctStay=vinh.some(x=>x.date===DATE_FIXED);
+  const correctEvent=countdown<0||addDays(state.startDate,countdown)===DATE_FIXED;
+  if(correctStay&&correctEvent)return {good:true,msg:'Lịch có đêm nghỉ tại Vinh đúng 31/12/2026. Chương trình pháo hoa vẫn cần xác minh.'};
+  if(correctStay&&!correctEvent)return {good:false,msg:`Bạn có nghỉ tại Vinh ngày 31/12 nhưng hoạt động Countdown lại nằm ngày ${formatDate(addDays(state.startDate,countdown))}. Hãy chuyển hoạt động về đúng ngày.`};
+  return {good:false,msg:`Hiện bạn nghỉ tại Vinh từ ${formatDate(vinh[0].date)}; Countdown dự kiến đêm 31/12/2026. Hãy điều chỉnh thời gian ở các điểm trước đó nếu muốn tham dự.`};
+}
+function render(){const days=state.days,stays=stayGroups(),nights=days.filter(d=>d.overnight).length,totalKm=days.reduce((s,d)=>s+(Number(d.km)||0),0),end=addDays(state.startDate,days.length-1);el('startDate').value=state.startDate;el('statDays').textContent=days.length;el('statNights').textContent=nights;el('statKm').textContent=totalKm.toLocaleString('vi-VN');el('statEnd').textContent=shortDate(end);el('heroDates').textContent=`${formatDate(state.startDate)} – ${formatDate(end)}`;el('heroDuration').textContent=`${days.length} ngày · ${nights} đêm`;
+  el('stays').innerHTML=stays.map((g,i)=>`<div class="stay-row"><div class="stay-name"><strong>${esc(g.name)}</strong><small>${shortDate(addDays(state.startDate,g.first))} – ${shortDate(addDays(state.startDate,g.last))}</small></div><div class="stepper"><button data-action="stay-minus" data-index="${i}" ${g.nights===1?'disabled title="Xóa ngày tương ứng để bỏ điểm đến"':'title="Bớt 1 đêm"'} aria-label="Bớt một đêm ở ${attr(g.name)}">−</button><span>${g.nights}</span><button data-action="stay-plus" data-index="${i}" title="Ở thêm 1 đêm" aria-label="Thêm một đêm ở ${attr(g.name)}">+</button></div></div>`).join('');
+  const c=countdownState();el('countdownAlert').className='panel side-callout'+(c.good?'':' alert');el('countdownAlert').innerHTML=`<div class="callout-h">${c.good?'✓':'!'} Đêm giao thừa · 31/12</div><p>${esc(c.msg)}</p><p style="margin-top:8px"><b>Quảng trường Hồ Chí Minh, Vinh</b> · Countdown và pháo hoa tầm cao hiện là kế hoạch dự kiến.</p>`;
+  const route=['Hà Nội',...stays.map(s=>s.name)];if(days[days.length-1]?.to&&!route.includes(days[days.length-1].to))route.push(days[days.length-1].to);el('routePills').innerHTML=route.map((r,i)=>`${i?'<span class="arrow">→</span>':''}<a href="#${i===0?'day-0':`day-${Math.max(0,stays[i-1]?.first??days.length-1)}`}" aria-label="Đến lịch ${attr(r)}">${esc(r)}${i>0&&stays[i-1]?` <span class="route-night">${stays[i-1].nights} đêm</span>`:''}</a>`).join('');
+  el('dayList').innerHTML=days.length?days.map(renderDay).join(''):`<div class="empty-state">🗺️<b>Chưa có ngày nào</b>Hãy thêm ngày mới để bắt đầu lập lịch.</div>`;
+}
+function renderDay(d,index){const date=addDays(state.startDate,index),c=clock(d),isCountdown=date===DATE_FIXED,hasMust=d.activities.some(a=>a.must), [year,mon,dy]=date.split('-'),night=d.overnight?`Nghỉ đêm: ${esc(d.overnight)}`:'Kết thúc chuyến đi';const warnings=c.acts.filter(x=>x.risk||x.collision).length;
+return `<article class="day-card" id="day-${index}" data-day-id="${attr(d.id)}">
+<div class="day-head"><div class="date-tile ${isCountdown?'festival':''}"><span class="weekday">${esc(week(date))}</span><span class="bigdate">${dy}/${mon}</span><span class="daynum">NGÀY ${index+1}</span></div>
+<div class="day-meta"><div class="day-title-row"><h3>${esc(d.title)}</h3>${isCountdown?'<span class="pill festival">🎇 Đêm 31/12</span>':''}${hasMust?'<span class="pill">★ Điểm ưu tiên</span>':''}</div><div class="day-route"><span>${esc(d.from)}</span><span>→</span><span>${esc(d.to)}</span><i class="dot"></i><span>~${Number(d.km).toLocaleString('vi-VN')} km</span><i class="dot"></i><span>${night}</span></div><p class="day-description">${esc(d.summary)}</p></div>
+<div class="day-tools"><button class="iconbtn" data-action="move-day-up" data-id="${attr(d.id)}" title="Đổi vị trí ngày lên trước" ${index===0?'disabled':''}>↑</button><button class="iconbtn" data-action="move-day-down" data-id="${attr(d.id)}" title="Đổi vị trí ngày xuống sau" ${index===state.days.length-1?'disabled':''}>↓</button><button class="iconbtn" data-action="edit-day" data-id="${attr(d.id)}" title="Sửa ngày">✎</button><button class="iconbtn" data-action="add-day-after" data-id="${attr(d.id)}" title="Chèn ngày sau">＋</button><button class="iconbtn danger" data-action="delete-day" data-id="${attr(d.id)}" title="Xóa ngày">✕</button></div></div>
+<div class="day-controls"><label class="start-time"><strong>Bắt đầu</strong> <input type="time" data-action="change-start-time" data-id="${attr(d.id)}" value="${attr(d.start)}" aria-label="Giờ bắt đầu ngày ${index+1}"></label><span class="duration-summary">${d.activities.length} hoạt động · Kết thúc khoảng <strong>${fmtMin(c.end)}</strong> ${warnings?`· <span style="color:#ae5a36">⚠ ${warnings} lưu ý</span>`:''}</span></div>
+<div class="activities">${d.activities.map((a,j)=>renderActivity(d,a,j,c.acts[j])).join('')}${d.activities.length?'':'<p style="color:#788b7e;font-size:12px">Chưa có hoạt động, hãy thêm bên dưới.</p>'}</div>
+<div class="day-bottom"><div style="display:flex;gap:7px;flex-wrap:wrap"><button class="btn soft" data-action="add-activity" data-id="${attr(d.id)}">＋ Thêm hoạt động</button><button class="btn" data-action="stay-here" data-id="${attr(d.id)}">☕ Ở thêm 1 ngày tại đây</button></div><span class="day-footnote">${warnings?'⚠ Kiểm tra giờ cố định và quãng nghỉ':'Giờ và thời lượng đều có thể thay đổi'}</span></div></article>`;}
+function renderActivity(d,a,j,t){const icon=CATEGORIES[a.kind]?.[0]||'📍';return `<div class="activity"><div class="times">${fmtMin(t.start)}<small>đến ${fmtMin(t.end)}</small></div><div class="activity-icon ${attr(a.kind)}">${icon}</div><div class="activity-info"><div class="activity-name">${esc(a.title)}</div>${a.place?`<div class="activity-note">⌖ ${esc(a.place)} <a title="Mở Google Maps" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(a.place)}" style="color:#0d7972;font-weight:700;text-decoration:none">↗</a></div>`:''}${a.note?`<div class="activity-note">${esc(a.note)}</div>`:''}<div class="activity-flags">${a.must?'<span class="must">★ Ưu tiên giữ</span>':''}${a.fixedTime?`<span class="fixed">Giờ cố định ${esc(a.fixedTime)}</span>`:''}${a.km?`<span class="km">🚙 ~${a.km} km</span>`:''}${t.risk?'<span class="risk">⚠ Quá 200 km chưa nghỉ</span>':''}${t.collision?'<span class="risk">⚠ Trùng giờ cố định</span>':''}</div></div>
+<div class="activity-actions"><div class="minute"><button data-action="duration-minus" data-day="${attr(d.id)}" data-id="${attr(a.id)}" title="Giảm 15 phút">−</button><span>${fmtDur(a.duration)}</span><button data-action="duration-plus" data-day="${attr(d.id)}" data-id="${attr(a.id)}" title="Tăng 15 phút">＋</button></div><button class="iconbtn" title="Lên trên" data-action="move-activity-up" data-day="${attr(d.id)}" data-id="${attr(a.id)}" ${j===0?'disabled':''}>↑</button><button class="iconbtn" title="Xuống dưới" data-action="move-activity-down" data-day="${attr(d.id)}" data-id="${attr(a.id)}" ${j===d.activities.length-1?'disabled':''}>↓</button><button class="iconbtn" title="Sửa hoạt động" data-action="edit-activity" data-day="${attr(d.id)}" data-id="${attr(a.id)}">✎</button><button class="iconbtn danger" title="Xóa hoạt động" data-action="delete-activity" data-day="${attr(d.id)}" data-id="${attr(a.id)}">✕</button></div></div>`;}
+function addExtraDay(index,city){const newD=day(`Ngày tự do tại ${city}`,city,city,city,'09:00',0,'Thêm một ngày ở lại. Có thể sửa hoạt động và giờ theo ý muốn.',[act('Ăn sáng, nghỉ ngơi','food',75,0,city),act('Tham quan / trải nghiệm tự chọn','visit',180,0,city,'Sửa thành địa điểm bạn thích.'),act('Ăn trưa và nghỉ','hotel',180,0,city),act('Tự do khám phá / ăn tối','visit',180,0,city)]);state.days.splice(index+1,0,newD);commit(`Đã thêm 1 ngày ở ${city}; các ngày sau tự dịch.`);setTimeout(()=>el(`day-${index+1}`)?.scrollIntoView({behavior:'smooth',block:'center'}),60);}
+function openDialog(title,fields,ctx){dialogContext=ctx;el('modalTitle').textContent=title;el('modalBody').innerHTML=fields;el('modalCover').hidden=false;document.body.style.overflow='hidden';setTimeout(()=>el('editForm').querySelector('input:not([type=checkbox]),select,textarea')?.focus(),30)}
+function closeDialog(){el('modalCover').hidden=true;document.body.style.overflow='';el('editForm').reset();dialogContext=null}
+const field=(label,name,value,type='text',opts='')=>`<div class="formfield"><label for="field-${name}">${label}</label><input id="field-${name}" name="${name}" type="${type}" value="${attr(value)}" ${opts}></div>`;
+const textArea=(label,name,value)=>`<div class="formfield full"><label for="field-${name}">${label}</label><textarea id="field-${name}" name="${name}">${esc(value)}</textarea></div>`;
+function openDayEditor(did,newAfter=null){const d=did?findDay(did):day('Ngày tự do','', '', '', '09:00',0,'',[]);const fields=`<div class="formgrid">${field('Tiêu đề ngày','title',d.title,'text','required maxlength="180"')}${field('Giờ bắt đầu','start',d.start,'time','required')}${field('Đi từ','from',d.from,'text','maxlength="100"')}${field('Đến','to',d.to,'text','maxlength="100"')}${field('Nghỉ đêm tại (để trống nếu về nhà)','overnight',d.overnight,'text','maxlength="100"')}${field('Km trong ngày (ước tính)','km',d.km,'number','min="0" max="5000"')}${textArea('Ghi chú ngày / phương án B','summary',d.summary)}</div><p class="modal-help">Sau khi đổi điểm đến, hãy kiểm tra lại km, hoạt động và các chặng nối tiếp. Ngày tháng tự tính từ thứ tự các ngày.</p>`;openDialog(did?'Chỉnh sửa ngày':'Tạo ngày mới',fields,{type:'day',did,newAfter});}
+function openActivityEditor(did,aid=null){const a=aid?findActivity(did,aid):act('Hoạt động mới','visit',60);const options=Object.entries(CATEGORIES).map(([key,val])=>`<option value="${key}" ${a.kind===key?'selected':''}>${val[0]} ${val[1]}</option>`).join('');const fields=`<div class="formgrid"><div class="formfield full"><label for="field-title">Tên hoạt động</label><input id="field-title" name="title" value="${attr(a.title)}" required maxlength="180"></div><div class="formfield"><label for="field-kind">Loại hoạt động</label><select id="field-kind" name="kind">${options}</select></div>${field('Thời lượng (phút)','duration',a.duration,'number','min="5" max="1440" step="5" required')}${field('Quãng đường lái xe (km, nếu có)','km',a.km,'number','min="0" max="2000"')}${field('Giờ cố định (để trống nếu linh động)','fixedTime',a.fixedTime,'time')}${textArea('Địa chỉ / tên địa điểm (có liên kết Google Maps)','place',a.place)}${textArea('Ghi chú, điều kiện thời tiết, quán ăn thay thế','note',a.note)}<div class="formfield full"><label class="checkboxlabel"><input name="must" type="checkbox" ${a.must?'checked':''}> Điểm ưu tiên giữ lại trong hành trình</label></div></div><p class="modal-help">Để giờ tự động dịch theo các hoạt động trước, hãy xóa “Giờ cố định”. Mỗi thay đổi thời lượng sẽ cập nhật mốc giờ về sau.</p>`;openDialog(aid?'Chỉnh sửa hoạt động':'Thêm hoạt động',fields,{type:'activity',did,aid});}
+function move(arr,i,j){if(i<0||j<0||i>=arr.length||j>=arr.length)return;[arr[i],arr[j]]=[arr[j],arr[i]];}
+async function copyText(text){try{await navigator.clipboard.writeText(text);notify('Đã sao chép lịch trình.');}catch(e){const ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');notify('Đã sao chép lịch trình.');}catch(e){notify('Trình duyệt không hỗ trợ sao chép tự động.')}ta.remove();}}
+function plainSummary(){let s=`ROADTRIP MIỀN TRUNG · ${formatDate(state.startDate)} – ${formatDate(addDays(state.startDate,state.days.length-1))}\n${state.days.length} ngày · ${state.days.filter(d=>d.overnight).length} đêm\n\n`;state.days.forEach((d,i)=>{s+=`NGÀY ${i+1} · ${formatDate(addDays(state.startDate,i))} · ${d.from} → ${d.to}\nNghỉ: ${d.overnight||'Về nhà'} · ~${d.km} km\n`;const c=clock(d);d.activities.forEach((a,j)=>{s+=`${fmtMin(c.acts[j].start)}  ${a.title} (${fmtDur(a.duration)})${a.must?' ★':''}\n`});s+='\n'});s+='*Giờ và km dự kiến; pháo hoa tại Vinh chưa được xác nhận cuối cùng.\n';return s;}
+function exportHTML(){
+  const shareKey=`share-${Date.now().toString(36)}`;
+  const safeJSON=JSON.stringify(state).replace(/</g,'\\u003c');
+  const embedding=`<script type="application/json" id="embeddedPlan" data-key="${shareKey}">${safeJSON}<\/script>`;
+  // Mỗi file HTML chia sẻ có khóa lưu riêng và sẵn dữ liệu đã chỉnh.
+  let html='<!doctype html>\n'+document.documentElement.outerHTML;
+  html=html.replace(/<script>\s*'use strict';/,`${embedding}\n<script>\n'use strict';`);
+  const blob=new Blob([html],{type:'text/html;charset=utf-8'});
+  const url=URL.createObjectURL(blob),a=document.createElement('a');
+  a.href=url;a.download=`roadtrip-da-cap-nhat-${state.startDate}.html`;
+  document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);
+  notify('Đã xuất HTML có sẵn toàn bộ lịch mới để chia sẻ.');
+}
+function exportJSON(){const blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=`roadtrip-mien-trung-${state.startDate}.json`;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);notify('Đã xuất tệp JSON để sao lưu/chia sẻ.');}
+function handleClick(event){const b=event.target.closest('[data-action]');if(!b)return;const a=b.dataset.action,did=b.dataset.day||b.dataset.id,aid=b.dataset.id;switch(a){
+  case 'scroll-timeline':el('timeline').scrollIntoView({behavior:'smooth'});break;
+  case 'print':window.print();break;
+  case 'export':exportJSON();break;
+  case 'export-html':exportHTML();break;
+  case 'import':el('importFile').click();break;
+  case 'copy':copyText(plainSummary());break;
+  case 'close-modal':closeDialog();break;
+  case 'reset':if(confirm('Khôi phục lịch gốc 26/12 – 02/01? Mọi thay đổi chưa xuất ra JSON sẽ mất.')){state=seed();commit('Đã khôi phục lịch trình gốc.')}break;
+  case 'stay-plus':{const g=stayGroups()[Number(b.dataset.index)];if(g)addExtraDay(g.last,g.name);break;}
+  case 'stay-minus':{const g=stayGroups()[Number(b.dataset.index)];if(g&&g.nights>1){const d=state.days[g.last];if(d.activities.some(x=>x.must)&&!confirm('Ngày bị rút có điểm ưu tiên. Vẫn xóa ngày này?'))return;state.days.splice(g.last,1);commit(`Đã rút 1 đêm ở ${g.name}.`);}break;}
+  case 'add-day-end':openDayEditor(null,state.days.length-1);break;
+  case 'add-day-after':openDayEditor(null,state.days.findIndex(x=>x.id===did));break;
+  case 'edit-day':openDayEditor(did);break;
+  case 'move-day-up':{const i=state.days.findIndex(x=>x.id===did);move(state.days,i,i-1);commit('Đã đổi thứ tự ngày. Hãy kiểm tra lại các chặng đường.');break;}
+  case 'move-day-down':{const i=state.days.findIndex(x=>x.id===did);move(state.days,i,i+1);commit('Đã đổi thứ tự ngày. Hãy kiểm tra lại các chặng đường.');break;}
+  case 'delete-day':{const i=state.days.findIndex(x=>x.id===did);if(i<0||state.days.length<2)return notify('Cần giữ ít nhất một ngày.');const d=state.days[i];const msg=d.activities.some(x=>x.must)?'Ngày này có điểm ưu tiên (Vũng Chùa / quê Bác). Bạn chắc chắn muốn xóa?':'Bạn chắc chắn muốn xóa ngày này? Các ngày sau sẽ dịch lên một ngày.';if(confirm(msg)){state.days.splice(i,1);commit('Đã xóa ngày; cần kiểm tra lại tuyến đường và km.')}break;}
+  case 'stay-here':{const i=state.days.findIndex(x=>x.id===did),city=state.days[i].overnight||state.days[i].to;if(city)addExtraDay(i,city);break;}
+  case 'add-activity':openActivityEditor(did);break;
+  case 'edit-activity':openActivityEditor(did,aid);break;
+  case 'delete-activity':{const d=findDay(did),i=d?.activities.findIndex(x=>x.id===aid);if(i>=0){if(d.activities[i].must&&!confirm('Đây là điểm ưu tiên. Xác nhận xóa hoạt động?'))return;d.activities.splice(i,1);commit('Đã xóa hoạt động.')}break;}
+  case 'duration-minus':case 'duration-plus':{const x=findActivity(did,aid);if(x){x.duration=Math.min(1440,Math.max(5,x.duration+(a==='duration-plus'?15:-15)));commit();}break;}
+  case 'move-activity-up':case 'move-activity-down':{const d=findDay(did);if(d){const i=d.activities.findIndex(x=>x.id===aid);move(d.activities,i,i+(a==='move-activity-up'?-1:1));commit();}break;}
+}}
+document.addEventListener('click',handleClick);
+el('startDate').addEventListener('change',ev=>{if(!ev.target.value)return;state.startDate=ev.target.value;commit('Đã dời ngày khởi hành; các ngày sau tự cập nhật.');});
+document.addEventListener('change',ev=>{const t=ev.target;if(t?.dataset.action==='change-start-time'){const d=findDay(t.dataset.id);if(d){d.start=t.value;commit('Đã cập nhật giờ bắt đầu và tính lại lịch trong ngày.')}}});
+el('editForm').addEventListener('submit',ev=>{ev.preventDefault();const ctx=dialogContext;if(!ctx)return;const f=new FormData(ev.currentTarget);const str=k=>String(f.get(k)||'').trim();if(ctx.type==='day'){const title=str('title');if(!title)return notify('Hãy điền tên ngày.');let d=ctx.did?findDay(ctx.did):null;if(!d){d=day(title,str('from'),str('to'),str('overnight'),str('start'),Number(str('km'))||0,str('summary'),[]);state.days.splice(Math.max(0,(ctx.newAfter??state.days.length-1)+1),0,d);}else{d.title=title;d.from=str('from');d.to=str('to');d.overnight=str('overnight');d.start=str('start');d.km=Math.max(0,Number(str('km'))||0);d.summary=str('summary');}}
+else if(ctx.type==='activity'){const d=findDay(ctx.did);if(!d)return;let a=ctx.aid?findActivity(ctx.did,ctx.aid):null;if(!a){a=act(str('title'),str('kind'),Number(str('duration'))||60);d.activities.push(a);}a.title=str('title');a.kind=CATEGORIES[str('kind')]?str('kind'):'visit';a.duration=Math.min(1440,Math.max(5,Number(str('duration'))||30));a.km=Math.max(0,Number(str('km'))||0);a.fixedTime=str('fixedTime');a.place=str('place');a.note=str('note');a.must=f.get('must')==='on';}
+closeDialog();commit('Đã lưu thay đổi vào lịch trình.');});
+el('modalCover').addEventListener('click',ev=>{if(ev.target===el('modalCover'))closeDialog();});
+document.addEventListener('keydown',ev=>{if(ev.key==='Escape'&&!el('modalCover').hidden)closeDialog()});
+el('importFile').addEventListener('change',async ev=>{const file=ev.target.files?.[0];if(!file)return;try{const contents=await file.text();const imported=normalize(JSON.parse(contents));if(confirm(`Thay lịch hiện tại bằng kế hoạch trong “${file.name}”?\nLịch hiện tại nên được Xuất JSON trước.`)){state=imported;commit('Đã nhập kế hoạch từ JSON.')}}catch(e){alert('Không thể đọc tệp JSON: '+e.message)}finally{ev.target.value=''}});
+render();save();
+</script>
+<script>
+  // Only register offline caching on secure origins; all paths work under /vono/.
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+    window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
+  }
+</script>
+</body>
+</html>
