@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Vono Roadtrip">
+  <rect width="512" height="512" rx="114" fill="#153b38"/>
+  <path d="M91 358c43-119 91-202 168-209 66-5 111 47 161 101" fill="none" stroke="#f9d49b" stroke-width="32" stroke-linecap="round"/>
+  <path d="M147 336c-20-41-27-75-8-109 16-30 41-45 68-49" fill="none" stroke="#6ec5b3" stroke-width="22" stroke-linecap="round" stroke-dasharray="6 45"/>
+  <path d="M380 219c22 0 40 18 40 40 0 34-40 78-40 78s-40-44-40-78c0-22 18-40 40-40z" fill="#f9d49b"/>
+  <circle cx="380" cy="258" r="13" fill="#153b38"/>
+  <path d="M90 381h332" stroke="#6ec5b3" stroke-width="15" stroke-linecap="round"/>
+</svg>
