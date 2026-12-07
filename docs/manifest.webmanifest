@@ -1,0 +1,19 @@
+{
+  "name": "Roadtrip miền Trung 2026–2027",
+  "short_name": "Vono Roadtrip",
+  "description": "Lịch trình roadtrip tự túc, chỉnh sửa linh hoạt và lưu trên thiết bị.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f7f4",
+  "theme_color": "#153b38",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
