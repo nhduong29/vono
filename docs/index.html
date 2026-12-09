@@ -605,7 +605,7 @@ function renderPrep(){
   var open={};
   document.querySelectorAll('.prep-card[data-group]').forEach(function(d){open[d.dataset.group]=d.open;});
   document.getElementById('prepGroups').innerHTML=PREP_GROUPS.map(function(g){
-    var all=prepItemsFor(g,p),groupDone=all.filter(function(t){return Boolean(p.done[t.id]);}).length);
+    var all=prepItemsFor(g,p),groupDone=all.filter(function(t){return Boolean(p.done[t.id]);}).length;
     var filtered=all.filter(function(it){return PREP_FILTER==='all'||(PREP_FILTER==='done' ? Boolean(p.done[it.id]):!p.done[it.id]);});
     var lines=filtered.map(function(it){
       var checked=Boolean(p.done[it.id]);
