@@ -22,7 +22,49 @@
     @media (max-width:790px){.head-inner{min-height:65px}.header-side .save-indicator{display:none}.shell{padding:0 14px}.hero{margin-top:15px;min-height:215px;border-radius:18px}.hero-copy{padding:26px 24px}.hero-map{opacity:.18;width:50%}.hero h1{letter-spacing:-1.2px}.hero-labels{margin-top:20px}.toolbar{gap:7px;margin:17px 0}.toolbar .btn{font-size:12px;padding:9px 11px}.toolbar-gap{display:none}.toolbar-note{flex-basis:100%}.layout{display:flex;flex-direction:column;gap:20px}.sidebar{position:static;max-height:none;overflow:visible;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}.sidebar .panel:nth-child(2){grid-column:2;grid-row:1}.sidebar .panel:nth-child(n+3){grid-column:span 2}.panel{padding:17px}.main-content{width:100%}.section-top h2{font-size:21px}.route-pills{padding-bottom:13px}.footer{padding:18px 14px}}
     @media (max-width:520px){.head-action{display:none}.brand-label strong{font-size:16px}.hero{min-height:235px}.hero-copy{padding:25px 21px}.hero h1{font-size:31px}.hero p{font-size:12px}.hero-labels span{font-size:11px}.sidebar{display:flex;flex-direction:column}.sidebar .panel{width:100%}.stat .n{font-size:23px}.day-head{display:grid;grid-template-columns:63px minmax(0,1fr);column-gap:12px;padding:15px}.date-tile{width:63px}.day-meta h3{font-size:17px}.day-tools{grid-column:1/-1;margin:1px 0 0}.day-description{font-size:11px}.day-route{font-size:11px}.activities{padding:4px 12px}.activity{grid-template-columns:76px 29px minmax(0,1fr);gap:7px;padding:12px 0}.activity .times{font-size:11px}.activity-name{font-size:12.5px}.activity-note{font-size:11px}.activity-actions{grid-column:3;margin-top:3px}.day-controls{padding:10px 12px}.day-bottom{padding:11px 12px}.modal-top,.modal-body,.modal-actions{padding:17px}.formgrid{grid-template-columns:1fr;gap:12px}.formfield.full{grid-column:1}.modal{max-height:92vh}.toast{left:10px;right:10px;bottom:10px}}
     @media print{@page{size:A4;margin:13mm}body{font-size:11px;background:white;color:#000}.shell{padding:0}.site-header,.toolbar,.sidebar,.day-tools,.activity-actions,.day-bottom,.start-time input,.footer,.btn,.banner{display:none!important}.hero{box-shadow:none;margin:0 0 15px;background:#eaf0ec!important;color:#000;min-height:auto;border:1px solid #cbd8cf;border-radius:8px;print-color-adjust:exact;-webkit-print-color-adjust:exact}.hero-copy{padding:18px 20px}.hero h1{font-size:26px;margin:7px 0}.hero h1 em{color:#436e61}.hero p,.eyebrow{color:#36574a}.hero-labels span{color:#25483e;border:1px solid #a8bdb1;background:transparent}.hero-map{display:none}.layout{display:block}.section-top{margin:0 0 5px}.section-top h2{font-size:16px}.route-pills{margin:0 0 12px;overflow:visible;flex-wrap:wrap}.route-pills a{padding:3px 7px;font-size:9px}.day-card{break-inside:avoid;page-break-inside:avoid;border:1px solid #d9e2da;border-radius:8px;box-shadow:none;margin-bottom:12px}.day-head{padding:10px;gap:10px}.day-meta h3{font-size:16px}.date-tile{width:54px;border-radius:6px;padding:6px}.date-tile .bigdate{font-size:18px}.day-controls{padding:5px 10px}.activities{padding:0 10px}.activity{grid-template-columns:74px 20px 1fr;padding:5px 0}.activity-icon{width:20px;height:20px;font-size:11px}.activity .times{font-size:10px}.activity-name{font-size:11px}.activity-note{font-size:9px}.activity-flags{margin-top:2px}.activity-flags span{font-size:8px}.day-description{font-size:10px}.start-time{font-size:10px}.start-time strong{display:inline}.duration-summary{font-size:10px}}
-  </style>
+  
+
+    /* Kế hoạch khách sạn – hoạt động độc lập với lịch trình */
+    .hotel-area{padding:9px 0 70px;scroll-margin-top:18px}
+    .hotel-area .section-top{margin-top:32px}.hotel-area .section-top h2{margin:3px 0 7px}
+    .hotel-summary{display:flex;flex-wrap:wrap;gap:11px;margin:17px 0}
+    .hotel-sum-cell{background:#fff;border:1px solid var(--line);padding:14px 19px;border-radius:15px;min-width:160px;flex:1;box-shadow:var(--shadow)}
+    .hotel-sum-cell b{font-size:22px;letter-spacing:-.5px;display:block}.hotel-sum-cell small{font-size:12px;color:var(--muted)}
+    .hotel-disclaimer{border-radius:13px;background:#fff8ea;border:1px solid #f0debd;padding:14px 17px;font-size:12px;color:#775d31;line-height:1.7}
+    .hotel-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:17px}
+    .hotel-card{background:#fff;border:1px solid var(--line);border-radius:19px;box-shadow:var(--shadow);overflow:hidden;min-width:0}
+    .hotel-card-top{padding:18px 20px 13px;display:flex;justify-content:space-between;gap:10px;align-items:start;border-bottom:1px solid var(--line)}
+    .hotel-card h3{margin:0;font-size:19px;letter-spacing:-.4px}
+    .hotel-card-top small{display:block;color:var(--muted);font-size:12px;margin-top:5px}
+    .hotel-feature{display:inline-block;background:#e9f3ed;color:#14665b;border-radius:20px;padding:5px 9px;font-size:11px;font-weight:750;white-space:nowrap}
+    .hotel-feature.orange{background:#fff1e2;color:#a85d23}
+    .hotel-body{padding:17px 20px}
+    .hotel-name{font-size:17px;font-weight:800;line-height:1.35;overflow-wrap:anywhere}
+    .hotel-rating{font-size:12px;color:#59706a;margin:5px 0 7px}
+    .hotel-note{font-size:12px;color:#5b726c;line-height:1.6;margin:6px 0 11px}
+    .hotel-price-range{background:var(--sage);border-radius:11px;padding:11px 13px;margin:11px 0;font-size:12px;line-height:1.65}
+    .hotel-price-range strong{font-size:15px;color:#134e49}.hotel-price-range small{display:block;color:#5c7973;font-size:11px}
+    .hotel-links{display:flex;flex-wrap:wrap;gap:12px;font-size:12px;font-weight:750;margin:10px 0 16px}
+    .hotel-links a{color:var(--teal);text-decoration:none}.hotel-links a:hover{text-decoration:underline}
+    .hotel-controls{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}
+    .hotel-controls label{font-size:11px;font-weight:700;color:#45625c;display:block}
+    .hotel-controls input,.hotel-controls select,.hotel-body textarea{display:block;width:100%;border:1px solid #d9e5de;border-radius:9px;background:#fff;padding:9px 10px;margin-top:5px;font-size:13px;color:#1e3633;min-width:0}
+    .hotel-body textarea{min-height:48px;resize:vertical}
+    .hotel-totals{font-size:12px;margin:3px 0 12px}.hotel-totals b{font-size:16px;color:var(--teal)}
+    .hotel-options{border-top:1px solid var(--line);margin-top:13px;padding-top:12px}
+    .hotel-options h4{margin:0 0 8px;font-size:12px;color:#547069}
+    .hotel-option{width:100%;display:flex;justify-content:space-between;align-items:center;gap:7px;padding:10px 8px;background:white;border:1px solid #e5eae6;border-radius:10px;margin-bottom:7px;text-align:left}
+    .hotel-option.is-chosen{background:#f0f8f2;border-color:#96c5ad}
+    .hotel-option .hotel-option-detail{flex:1;min-width:0;overflow-wrap:anywhere}
+    .hotel-option strong{font-size:12px;display:block}.hotel-option small{font-size:11px;color:var(--muted);display:block;margin-top:2px}
+    .hotel-option em{font-style:normal;color:#0d7772;font-size:11px;font-weight:750;white-space:nowrap}
+    .hotel-custom{margin-top:8px;display:block;width:100%;background:#fff;border:1px dashed #8caaa1;color:#276f65;border-radius:10px;padding:10px;font-weight:700;font-size:12px}
+    .hotel-quick{font-size:13px}.hotel-quick b{font-size:19px}.hotel-quick a{color:var(--teal);font-weight:750}
+    @media(max-width:900px){.hotel-grid{grid-template-columns:1fr}.hotel-card-top{padding:15px}.hotel-body{padding:15px}}
+    @media(max-width:520px){.hotel-sum-cell{min-width:calc(50% - 8px);padding:12px}.hotel-sum-cell b{font-size:19px}.hotel-controls{grid-template-columns:1fr}.hotel-card-top h3{font-size:17px}}
+    @media print{.hotel-links,.hotel-controls,.hotel-options,.hotel-custom,.hotel-body textarea{display:none!important}.hotel-grid{grid-template-columns:1fr 1fr;gap:10px}.hotel-card{break-inside:avoid;box-shadow:none}.hotel-area{page-break-before:always}.hotel-sum-cell{box-shadow:none}}
+
+</style>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="Roadtrip">
@@ -48,6 +90,7 @@
 </section>
 <div class="toolbar" role="toolbar" aria-label="Thao tác kế hoạch">
   <button class="btn primary" data-action="add-day-end">＋ Thêm ngày</button>
+  <button class="btn" data-action="scroll-hotels">🛏️ Khách sạn & ngân sách</button>
   <button class="btn soft" data-action="export-html">↓ Xuất HTML đã chỉnh</button>
   <button class="btn" data-action="export">↓ Sao lưu JSON</button>
   <button class="btn" data-action="import">↑ Nhập kế hoạch</button>
@@ -78,6 +121,7 @@
       <p class="hint">Muốn bỏ hẳn một điểm đến? Có thể xóa/sửa ngày tương ứng ở lịch bên phải.</p>
     </section>
     <section id="countdownAlert" class="panel side-callout"></section>
+    <section class="panel" id="hotelQuick"><h3>🛏️ Khách sạn</h3><p class="hint">Đang tải danh sách lưu trú...</p></section>
     <section class="panel">
       <h3>☁ Lưu ý theo mùa & lái xe</h3>
       <ul class="side-list"><li><b>Nghỉ lái xe:</b> khoảng 150–200 km hoặc 2 giờ/lần. Không cố chạy đủ km nếu mệt.</li><li><b>Cuối tháng 12:</b> Huế và Hội An có thể mưa; ưu tiên lịch có phương án trong nhà.</li><li><b>Phong Nha:</b> hang động và đường vào phụ thuộc mưa, ngập.</li><li><b>Countdown Vinh:</b> pháo hoa mới ở mức dự kiến, cần kiểm tra lịch chính thức.</li><li><b>Điều chỉnh tuyến:</b> tự kiểm tra lại đường, số km và lối vào trạm nghỉ sau khi đổi điểm đến.</li></ul>
@@ -91,6 +135,13 @@
     <div id="dayList"></div>
   </section>
 </div>
+
+<section id="hotelPlanner" class="hotel-area" aria-label="Danh sách khách sạn và ngân sách lưu trú">
+  <div class="section-top"><div><div class="kicker">FAMILY STAYS / 2 NGƯỜI LỚN + 2 TRẺ</div><h2>Khách sạn cho từng điểm nghỉ</h2><p>3 lựa chọn mỗi nơi · Chọn khách sạn, sửa giá phòng dự kiến và ghi chú đặt phòng.</p></div></div>
+  <div class="hotel-disclaimer">⚠️ <b>Giá gia đình là dự trù, chưa phải báo giá ngày 26/12–02/01.</b> Các mức tham khảo dựa trên danh sách đã so sánh, không cập nhật theo thời gian thực. Khi đặt, nhập đúng <b>2 người lớn + trẻ 10 tuổi + trẻ 3 tuổi</b>, xác nhận phòng đủ 4 người, phụ thu trẻ em, giường phụ, chỗ đậu ô tô và điều kiện hoàn hủy. Đánh giá được ghi rõ nguồn (Hotels.com, Booking.com hoặc Google Maps).</div>
+  <div id="hotelOverview" class="hotel-summary" aria-live="polite"></div>
+  <div id="hotelGroups" class="hotel-grid"></div>
+</section>
 </main>
 <footer class="footer"><span>WAYPOINT · Kế hoạch cá nhân, có thể hoạt động offline. Không gửi thông tin lên máy chủ.</span><span>Dữ liệu tuyến và giờ di chuyển mang tính tham khảo · Vui lòng ưu tiên an toàn.</span></footer>
 <div class="modal-cover" id="modalCover" hidden role="presentation">
@@ -179,7 +230,7 @@ function seed(){return {version:2,startDate:'2026-12-26',days:[
   act('Lái xe về Hà Nội','drive',120,105,'Hà Nội')])
 ]};}
 const clone=o=>JSON.parse(JSON.stringify(o));
-function normalize(raw){if(!raw||!Array.isArray(raw.days)||raw.days.length>100||raw.days.length<1)throw Error('Định dạng kế hoạch không hợp lệ hoặc quá nhiều ngày.');if(!/^\d{4}-\d{2}-\d{2}$/.test(raw.startDate||''))throw Error('Ngày khởi hành không hợp lệ.');return {version:2,startDate:raw.startDate,days:raw.days.map(d=>{if(!d||!Array.isArray(d.activities)||d.activities.length>100)throw Error('Dữ liệu ngày không hợp lệ.');return {id:String(d.id||makeId()),title:String(d.title||'Ngày tự do').slice(0,180),from:String(d.from||'').slice(0,100),to:String(d.to||'').slice(0,100),overnight:String(d.overnight||'').slice(0,100),start:/^\d{2}:\d{2}$/.test(d.start||'')?d.start:'08:00',km:Math.max(0,Math.min(5000,Number(d.km)||0)),summary:String(d.summary||'').slice(0,750),activities:d.activities.map(a=>({id:String(a.id||makeId()),title:String(a.title||'Hoạt động').slice(0,180),kind:CATEGORIES[a.kind]?a.kind:'visit',duration:Math.max(5,Math.min(1440,Number(a.duration)||30)),km:Math.max(0,Math.min(2000,Number(a.km)||0)),place:String(a.place||'').slice(0,240),note:String(a.note||'').slice(0,1000),must:Boolean(a.must),fixedTime:/^([01]\d|2[0-3]):[0-5]\d$/.test(a.fixedTime||'')?a.fixedTime:''}))};})};}
+function normalize(raw){if(!raw||!Array.isArray(raw.days)||raw.days.length>100||raw.days.length<1)throw Error('Định dạng kế hoạch không hợp lệ hoặc quá nhiều ngày.');if(!/^\d{4}-\d{2}-\d{2}$/.test(raw.startDate||''))throw Error('Ngày khởi hành không hợp lệ.');return {version:3,startDate:raw.startDate,hotelPicks:(raw.hotelPicks&&typeof raw.hotelPicks==='object'&&!Array.isArray(raw.hotelPicks))?raw.hotelPicks:{},days:raw.days.map(d=>{if(!d||!Array.isArray(d.activities)||d.activities.length>100)throw Error('Dữ liệu ngày không hợp lệ.');return {id:String(d.id||makeId()),title:String(d.title||'Ngày tự do').slice(0,180),from:String(d.from||'').slice(0,100),to:String(d.to||'').slice(0,100),overnight:String(d.overnight||'').slice(0,100),start:/^\d{2}:\d{2}$/.test(d.start||'')?d.start:'08:00',km:Math.max(0,Math.min(5000,Number(d.km)||0)),summary:String(d.summary||'').slice(0,750),activities:d.activities.map(a=>({id:String(a.id||makeId()),title:String(a.title||'Hoạt động').slice(0,180),kind:CATEGORIES[a.kind]?a.kind:'visit',duration:Math.max(5,Math.min(1440,Number(a.duration)||30)),km:Math.max(0,Math.min(2000,Number(a.km)||0)),place:String(a.place||'').slice(0,240),note:String(a.note||'').slice(0,1000),must:Boolean(a.must),fixedTime:/^([01]\d|2[0-3]):[0-5]\d$/.test(a.fixedTime||'')?a.fixedTime:''}))};})};}
 let state;
 try{const saved=localStorage.getItem(planStorageKey);state=saved?normalize(JSON.parse(saved)):(embeddedPlan?normalize(JSON.parse(embeddedPlan.textContent)):seed());}catch(e){try{state=embeddedPlan?normalize(JSON.parse(embeddedPlan.textContent)):seed()}catch(again){state=seed()}}
 let dialogContext=null,toastTimer=0,draggingDay=null;
@@ -254,6 +305,7 @@ function exportHTML(){
 function exportJSON(){const blob=new Blob([JSON.stringify(state,null,2)],{type:'application/json;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=`roadtrip-mien-trung-${state.startDate}.json`;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);notify('Đã xuất tệp JSON để sao lưu/chia sẻ.');}
 function handleClick(event){const b=event.target.closest('[data-action]');if(!b)return;const a=b.dataset.action,did=b.dataset.day||b.dataset.id,aid=b.dataset.id;switch(a){
   case 'scroll-timeline':el('timeline').scrollIntoView({behavior:'smooth'});break;
+   case 'scroll-hotels':el('hotelPlanner').scrollIntoView({behavior:'smooth'});break;
   case 'print':window.print();break;
   case 'export':exportJSON();break;
   case 'export-html':exportHTML();break;
@@ -292,6 +344,131 @@ render();save();
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
     window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
   }
+</script>
+
+<script>
+(function(){
+'use strict';
+const HOTEL_CATALOG={"Đà Nẵng":[{"id":"dn-cozy","name":"Cozy Danang Boutique Hotel","score":"9,6/10","source":"Hotels.com","publicPrice":1600000,"min":2000000,"max":3200000,"preferred":true,"address":"Hải Châu, Đà Nẵng","note":"Gần cầu Rồng, thuận khám phá trung tâm; có loại phòng gia đình 1 giường đôi + 2 giường đơn. Hỏi lại chỗ đỗ xe."},{"id":"dn-sala","name":"Sala Danang Beach Hotel","score":"9,4/10","source":"Hotels.com","publicPrice":1480000,"min":2200000,"max":3500000,"address":"Mỹ Khê, Đà Nẵng","note":"Thuận biển Mỹ Khê, nhiều tiện ích; di chuyển vào trung tâm bằng ô tô."},{"id":"dn-tms","name":"TMS Hotel Da Nang Beach","score":"9,6/10","source":"Hotels.com","publicPrice":2030000,"min":2600000,"max":4200000,"address":"Mỹ Khê, Đà Nẵng","note":"Gần bãi biển, hồ bơi tầng thượng. Xác nhận hạng phòng đủ bốn người."}],"Hội An":[{"id":"ha-emm","name":"ÊMM Hotel Hoi An","score":"4,8/5","source":"Google Maps","publicPrice":null,"min":1700000,"max":2800000,"address":"187 Lý Thường Kiệt, Hội An","note":"Khách sạn sân vườn, thuận di chuyển đến phố cổ và đỗ xe; kiểm tra phòng gia đình."},{"id":"ha-historic","name":"Hoi An Historic Hotel","score":"9,2/10","source":"Hotels.com","publicPrice":1460000,"min":1800000,"max":3000000,"preferred":true,"address":"10 Trần Hưng Đạo, Hội An","note":"Rất thuận tiện đi bộ phố cổ, tham quan và ăn tối; xác nhận chỗ đỗ xe và sức chứa."},{"id":"ha-rivertown","name":"RiverTown Hoi An Resort & Spa","score":"5,0/5","source":"Google Maps","publicPrice":null,"min":3200000,"max":5200000,"address":"47 Thoại Ngọc Hầu, Hội An","note":"Resort ven sông có hồ bơi và tiện ích trẻ em; cần kiểm tra nguy cơ nước cao cuối tháng 12."}],"Huế":[{"id":"hue-jade","name":"Jade Hotel","score":"4,8/5","source":"Google Maps","publicPrice":null,"min":1500000,"max":2500000,"address":"43 Hùng Vương, Huế","note":"Giá dễ chịu, gần ăn uống và sông Hương; hỏi rõ loại phòng đủ bốn người."},{"id":"hue-senna","name":"Senna Hue Hotel","score":"9,6/10","source":"Hotels.com","publicPrice":1430000,"min":2000000,"max":3300000,"preferred":true,"address":"7 Nguyễn Tri Phương, Huế","note":"Trung tâm Huế, thuận đi Đại Nội và ăn uống; trẻ 10 tuổi có thể phát sinh phụ thu."},{"id":"hue-melia","name":"Meliá Vinpearl Hue","score":"9,6/10","source":"Hotels.com","publicPrice":1850000,"min":2500000,"max":4000000,"address":"50A Hùng Vương, Huế","note":"Khách sạn cao tầng, hồ bơi trong nhà, dễ di chuyển ngày mưa."}],"Đồng Hới":[{"id":"dh-dolphin","name":"Dolphin Homestay","score":"4,9/5","source":"Google Maps","publicPrice":null,"min":700000,"max":1300000,"address":"42 Nguyễn Du, Đồng Hới","note":"Homestay nhỏ, tiết kiệm, gần sông; xác nhận phòng gia đình và chỗ đỗ xe."},{"id":"dh-rex","name":"Rex Quang Binh Hotel","score":"8,6/10","source":"Hotels.com","publicPrice":890000,"min":1200000,"max":2100000,"address":"09 Bạch Đằng, Đồng Hới","note":"Khách sạn hiện đại trong thành phố, thuận khởi hành sớm đi Vũng Chùa."},{"id":"dh-melia","name":"Meliá Vinpearl Quang Binh","score":"9,6/10","source":"Hotels.com","publicPrice":1420000,"min":2500000,"max":4000000,"preferred":true,"address":"Quách Xuân Kỳ, Đồng Hới","note":"Có lựa chọn phòng gia đình hoặc hai phòng ngủ; hồ bơi trong nhà, gần trung tâm."}],"Vinh":[{"id":"vinh-phoenix","name":"Phoenix Crowne Vinh Hotel","score":"9,2/10","source":"Booking.com","publicPrice":1260000,"min":1900000,"max":3500000,"preferred":true,"address":"78 Nguyễn Thị Minh Khai, Vinh","note":"Ưu tiên kiểm tra đường đi bộ đến Quảng trường Hồ Chí Minh, đường cấm xe và phụ phí đêm 31/12."},{"id":"vinh-sheraton","name":"Sheraton Vinh","score":"9,2/10","source":"Booking.com","publicPrice":2140000,"min":2900000,"max":5000000,"address":"Lô Quang Vinh, đường Quang Trung, Vinh","note":"Khách sạn mới, bãi đỗ xe tại chỗ có điều kiện; cân nhắc lộ trình xem Countdown.","official":"https://www.marriott.com/vi/hotels/viisi-sheraton-vinh/overview/"},{"id":"vinh-muongthanh","name":"Mường Thanh Grand Phương Đông","score":"7,3/10","source":"Booking.com","publicPrice":680000,"min":1300000,"max":2800000,"address":"2 Trường Thi, Vinh","note":"Vị trí gần quảng trường nhưng điểm đánh giá phòng thấp hơn; cần so sánh kỹ."}],"Ninh Bình":[{"id":"nb-pataco","name":"Pataco Tam Coc Hotel","score":"9,6/10","source":"Hotels.com","publicPrice":null,"min":2500000,"max":3500000,"preferred":true,"address":"Thôn Khê Ngoài, Nam Hoa Lư, Ninh Bình","note":"Family Room 45 m², 1 giường đôi + 2 giường đơn, 4 người; giá niêm yết từ 2,5 triệu, trẻ 10 tuổi có phụ thu theo chính sách.","official":"https://patacotamcochotel.com/room/family-room/"},{"id":"nb-emeralda","name":"Emeralda Resort Tam Coc","score":"4,5/5","source":"Google Maps","publicPrice":null,"min":2100000,"max":3500000,"address":"Đường Tam Cốc, Nam Hoa Lư, Ninh Bình","note":"Thuận bến thuyền Tam Cốc và tham quan Ninh Bình. Hỏi giá phòng gia đình."},{"id":"nb-hiddencharm","name":"Ninh Binh Hidden Charm Hotel & Resort","score":"4,8/5","source":"Google Maps","publicPrice":null,"min":2700000,"max":4200000,"address":"Trung tâm du lịch Tam Cốc – Bích Động, Ninh Bình","note":"Có lựa chọn phòng thông nhau cho gia đình; gần Tam Cốc, thuận di chuyển Tràng An."}]};
+const HOTEL_STATUSES={considering:'Đang cân nhắc',pending:'Đang hỏi phòng',confirmed:'Tôi đã đặt'};
+const validPrice=n=>Number.isFinite(Number(n))&&Number(n)>=0&&Number(n)<=100000000;
+function ensureHotelPicks(){if(!state.hotelPicks||typeof state.hotelPicks!=='object'||Array.isArray(state.hotelPicks))state.hotelPicks={};return state.hotelPicks}
+function hotelMoney(n){return Number(n||0).toLocaleString('vi-VN')+' đ'}
+function hotelMillions(n){return (Number(n||0)/1000000).toLocaleString('vi-VN',{maximumFractionDigits:2})+' triệu'}
+function hotelPick(city){
+  const catalog=HOTEL_CATALOG[city]||[],saved=ensureHotelPicks()[city]||{};
+  let hotel=catalog.find(item=>item.id===saved.hotelId);
+  if(saved.hotelId==='custom'&&typeof saved.customName==='string'&&saved.customName.trim()){
+    hotel={id:'custom',name:saved.customName.slice(0,160),score:'—',source:'Tự thêm',publicPrice:null,min:0,max:0,address:city,note:'Bạn tự thêm vào kế hoạch; kiểm tra trực tiếp với nơi lưu trú.'};
+  }
+  if(!hotel)hotel=catalog.find(item=>item.preferred)||catalog[0]||null;
+  const fallback=hotel?Math.round(((hotel.min+hotel.max)/2)/100000)*100000:0;
+  const price=validPrice(saved.nightly)?Number(saved.nightly):fallback;
+  const status=HOTEL_STATUSES[saved.status]?saved.status:'considering';
+  const note=typeof saved.note==='string'?saved.note.slice(0,1000):'';
+  return {hotel,price,status,note};
+}
+function bookingLink(h,city,checkin,checkout){
+  const query=new URLSearchParams();
+  query.set('ss',h.name+', '+city+', Việt Nam');
+  query.set('checkin',checkin);query.set('checkout',checkout);
+  query.set('group_adults','2');query.set('group_children','2');
+  query.append('age','10');query.append('age','3');query.set('no_rooms','1');
+  return 'https://www.booking.com/searchresults.vi.html?'+query.toString();
+}
+function mapLink(h,city){return 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(h.name+' '+(h.address||city)+' Việt Nam')}
+function selectedInfo(h){
+  if(!h)return '<span style="color:#a56d3b">Chưa có khách sạn gợi ý cho nơi này.</span>';
+  return '<div class="hotel-name">'+esc(h.name)+'</div>'
+  +'<div class="hotel-rating">★ '+esc(h.score)+' · '+esc(h.source)+'</div>'
+  +'<div class="hotel-note">'+esc(h.note||'')+'</div>';
+}
+function hotelCard(group,index){
+  const city=group.name,hotelList=HOTEL_CATALOG[city]||[],pick=hotelPick(city),h=pick.hotel;
+  const arrival=addDays(state.startDate,group.first);
+  const departure=addDays(state.startDate,group.last+1);
+  const range=h&&h.id!=='custom'
+    ?'<div class="hotel-price-range"><strong>Ước tính gia đình: '+hotelMillions(h.min)+' – '+hotelMillions(h.max)+'/đêm</strong>'
+      +(h.publicPrice?'<small>Giá tham khảo từng thấy cho 2 người lớn ở ngày khác: '+hotelMoney(h.publicPrice)+'/đêm</small>':'')
+      +(city==='Ninh Bình'&&h.id==='nb-pataco'?'<small>Website khách sạn niêm yết Family Room từ 2,5 triệu; cần xác nhận phụ thu bé 10 tuổi.</small>':'')+'</div>'
+    :'<div class="hotel-price-range">Giá tự nhập của bạn · chưa được khách sạn xác nhận.</div>';
+  const opts=hotelList.map(item=>{
+    const selected=h&&item.id===h.id;
+    return '<button type="button" class="hotel-option '+(selected?'is-chosen':'')+'" data-hotel-action="choose" data-hotel-city="'+attr(city)+'" data-hotel-id="'+attr(item.id)+'">'
+      +'<span class="hotel-option-detail"><strong>'+esc(item.name)+'</strong><small>★ '+esc(item.score)+' · '+esc(item.source)+' · '+hotelMillions(item.min)+' – '+hotelMillions(item.max)+'/đêm</small></span>'
+      +'<em>'+(selected?'✓ Đã chọn':'Chọn')+'</em></button>';
+  }).join('');
+  const options=Object.entries(HOTEL_STATUSES).map(pair=>'<option value="'+pair[0]+'" '+(pick.status===pair[0]?'selected':'')+'>'+pair[1]+'</option>').join('');
+  return '<article class="hotel-card">'
+   +'<div class="hotel-card-top"><div><h3>'+esc(city)+'</h3><small>Nhận '+shortDate(arrival)+' · Trả '+shortDate(departure)+' · '+group.nights+' đêm · 2 NL + bé 10 & 3 tuổi</small></div>'
+   +'<span class="hotel-feature '+(city==='Vinh'?'orange':'')+'">'+(city==='Vinh'?'🎆 31/12':'🛏️ Lưu trú')+'</span></div>'
+   +'<div class="hotel-body">'+selectedInfo(h)+range
+   +(h?'<div class="hotel-links"><a target="_blank" rel="noopener noreferrer" href="'+attr(bookingLink(h,city,arrival,departure))+'">↗ Tìm giá đúng ngày và 4 khách</a><a target="_blank" rel="noopener noreferrer" href="'+attr(mapLink(h,city))+'">↗ Bản đồ</a>'+(h.official?'<a target="_blank" rel="noopener noreferrer" href="'+attr(h.official)+'">↗ Website chính thức</a>':'')+'</div>':'')
+   +'<div class="hotel-controls">'
+   +'<label>Giá dự trù / đêm (VND)<input data-hotel-price data-hotel-city="'+attr(city)+'" type="number" inputmode="numeric" min="0" max="100000000" step="50000" value="'+pick.price+'"></label>'
+   +'<label>Trạng thái (ghi chú thủ công)<select data-hotel-status data-hotel-city="'+attr(city)+'">'+options+'</select></label>'
+   +'</div><div class="hotel-totals">Tổng '+group.nights+' đêm: <b>'+hotelMoney(pick.price*group.nights)+'</b></div>'
+   +'<label style="display:block;font-size:11px;font-weight:700;color:#45625c">Ghi chú riêng (giường, phụ thu, đỗ xe...)'
+   +'<textarea data-hotel-note data-hotel-city="'+attr(city)+'" rows="2" maxlength="1000" placeholder="Ví dụ: cần 1 giường đôi + 2 giường đơn">'+esc(pick.note)+'</textarea></label>'
+   +'<div class="hotel-options"><h4>Các lựa chọn để so sánh</h4>'+opts+'</div>'
+   +'<button type="button" class="hotel-custom" data-hotel-action="custom" data-hotel-city="'+attr(city)+'">＋ Nhập khách sạn khác</button>'
+   +'</div></article>';
+}
+function hotelTextSummary(){
+  const stays=stayGroups();
+  let out='\nKHÁCH SẠN DỰ KIẾN (CHƯA PHẢI ĐẶT PHÒNG)\n';
+  let sum=0;
+  stays.forEach(group=>{const p=hotelPick(group.name);const total=group.nights*p.price;sum+=total;out+=group.name+' | '+group.nights+' đêm | '+(p.hotel?.name||'Chưa chọn')+' | '+hotelMoney(p.price)+'/đêm | '+HOTEL_STATUSES[p.status]+'\n';});
+  return out+'TỔNG DỰ TRÙ PHÒNG: '+hotelMoney(sum)+'\n';
+}
+function renderHotels(){
+  if(!document.getElementById('hotelGroups'))return;
+  const stays=stayGroups();
+  const totals=stays.reduce((acc,g)=>{const p=hotelPick(g.name);acc.value+=g.nights*p.price;acc.nights+=g.nights;acc.confirmed+=(p.status==='confirmed'?g.nights:0);return acc;},{value:0,nights:0,confirmed:0});
+  document.getElementById('hotelOverview').innerHTML='<div class="hotel-sum-cell"><b>'+hotelMoney(totals.value)+'</b><small>Tổng dự trù theo lựa chọn hiện tại</small></div>'
+    +'<div class="hotel-sum-cell"><b>'+stays.length+' điểm · '+totals.nights+' đêm</b><small>Tự điều chỉnh theo lịch trình</small></div>'
+    +'<div class="hotel-sum-cell"><b>'+totals.confirmed+'/'+totals.nights+' đêm</b><small>Đánh dấu đã đặt (thủ công)</small></div>';
+  document.getElementById('hotelGroups').innerHTML=stays.map(hotelCard).join('');
+  const quick=document.getElementById('hotelQuick');
+  if(quick)quick.innerHTML='<h3>🛏️ Ngân sách khách sạn</h3><p class="hotel-quick"><b>'+hotelMoney(totals.value)+'</b><br><span>'+stays.length+' điểm nghỉ, '+totals.nights+' đêm; 2 NL + 2 bé</span><br><a href="#hotelPlanner">Xem / sửa khách sạn ↗</a></p><p class="hint">Chỉ là dự trù, chưa phải tiền đã thanh toán.</p>';
+}
+const formerRender=render;
+render=function(){formerRender();renderHotels()};
+const formerSummary=plainSummary;
+plainSummary=function(){return formerSummary()+hotelTextSummary()};
+document.addEventListener('click',event=>{
+  const btn=event.target.closest('[data-hotel-action]');if(!btn)return;
+  const city=btn.dataset.hotelCity,act=btn.dataset.hotelAction;
+  if(!city)return;
+  if(act==='choose'){
+    const h=(HOTEL_CATALOG[city]||[]).find(v=>v.id===btn.dataset.hotelId);
+    if(!h)return;
+    ensureHotelPicks()[city]={hotelId:h.id,nightly:Math.round(((h.min+h.max)/2)/100000)*100000,status:'considering',note:''};
+    commit('Đã chọn '+h.name+' cho '+city+'.');
+  }else if(act==='custom'){
+    const current=hotelPick(city);
+    const name=prompt('Tên khách sạn ở '+city+'?',current.hotel?.name||'');
+    if(name===null||!name.trim())return;
+    const input=prompt('Giá dự kiến 1 đêm cho 2 người lớn + hai bé (VND)?',String(current.price));
+    if(input===null)return;
+    const val=Number(input.replace(/[.,\s]/g,''));
+    if(!validPrice(val))return alert('Vui lòng nhập giá VND hợp lệ (0–100.000.000).');
+    ensureHotelPicks()[city]={hotelId:'custom',customName:name.trim().slice(0,160),nightly:val,status:'considering',note:''};
+    commit('Đã lưu khách sạn riêng ở '+city+'.');
+  }
+});
+document.addEventListener('change',event=>{
+  const inp=event.target,city=inp.dataset.hotelCity;
+  if(!city||(!inp.hasAttribute('data-hotel-price')&&!inp.hasAttribute('data-hotel-status')&&!inp.hasAttribute('data-hotel-note')))return;
+  const p=hotelPick(city);const raw=ensureHotelPicks()[city]||{};
+  const entry={hotelId:p.hotel?.id||'custom',customName:raw.customName||'',nightly:p.price,status:p.status,note:p.note};
+  if(inp.hasAttribute('data-hotel-price')){if(!validPrice(inp.value))return alert('Giá phòng không hợp lệ.');entry.nightly=Number(inp.value);}
+  if(inp.hasAttribute('data-hotel-status'))entry.status=HOTEL_STATUSES[inp.value]?inp.value:'considering';
+  if(inp.hasAttribute('data-hotel-note'))entry.note=String(inp.value||'').slice(0,1000);
+  ensureHotelPicks()[city]=entry;commit('Đã lưu thông tin khách sạn ở '+city+'.');
+});
+renderHotels();
+})();
 </script>
 </body>
 </html>
