@@ -64,6 +64,37 @@
     @media(max-width:520px){.hotel-sum-cell{min-width:calc(50% - 8px);padding:12px}.hotel-sum-cell b{font-size:19px}.hotel-controls{grid-template-columns:1fr}.hotel-card-top h3{font-size:17px}}
     @media print{.hotel-links,.hotel-controls,.hotel-options,.hotel-custom,.hotel-body textarea{display:none!important}.hotel-grid{grid-template-columns:1fr 1fr;gap:10px}.hotel-card{break-inside:avoid;box-shadow:none}.hotel-area{page-break-before:always}.hotel-sum-cell{box-shadow:none}}
 
+
+/* Family packing & departure checklist */
+.prep-area{padding:32px 0 56px;scroll-margin-top:20px}
+.prep-intro{background:#edf5ef;border:1px solid #cfe3d6;border-radius:15px;padding:14px 18px;margin:16px 0 18px;font-size:13px;color:#285c50}
+.prep-summary{display:flex;align-items:center;flex-wrap:wrap;gap:16px;background:white;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow)}
+.prep-progress-stat{flex:0 0 170px}.prep-progress-stat strong{font-size:29px;letter-spacing:-.8px;color:#155e58}.prep-progress-stat small{display:block;color:var(--muted);font-size:12px}
+.prep-progress-main{flex:1;min-width:190px}.prep-progress-bar{width:100%;height:11px;border-radius:20px;background:#e4ece6;overflow:hidden}.prep-progress-bar>span{display:block;height:100%;background:linear-gradient(90deg,#0b8c79,#77b89a);border-radius:20px;transition:width .2s}
+.prep-progress-main p{font-size:12px;margin:7px 0 0;color:var(--muted)}
+.prep-filters{display:flex;gap:7px;flex-wrap:wrap;margin:18px 0}.prep-filters button{padding:8px 13px;border:1px solid #d5e3db;border-radius:10px;background:white;color:#46675d;font-weight:700;font-size:12px}.prep-filters button.is-active{color:white;background:#19766b;border-color:#19766b}
+.prep-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+.prep-card{border:1px solid var(--line);border-radius:17px;overflow:hidden;background:white;box-shadow:var(--shadow)}
+.prep-card summary{list-style:none;display:flex;align-items:center;gap:10px;cursor:pointer;background:#f8faf8;padding:16px;border-bottom:1px solid var(--line)}
+.prep-card summary::-webkit-details-marker{display:none}
+.prep-card:not([open]) summary{border-bottom:0}
+.prep-card .prep-icon{display:grid;place-items:center;background:#e8f3ed;border-radius:12px;width:38px;height:38px;font-size:20px;flex:none}
+.prep-card .prep-heading{flex:1;min-width:0}.prep-card .prep-heading strong{display:block;color:#204a43;font-size:14px}.prep-card .prep-heading small{font-size:11px;color:#6d837b}
+.prep-chevron{color:#668077;font-size:17px;transform:rotate(0deg)}.prep-card[open] .prep-chevron{transform:rotate(90deg)}
+.prep-list{padding:7px 15px 12px}.prep-row{display:flex;align-items:flex-start;gap:9px;padding:11px 0;border-bottom:1px solid #eff2ef;line-height:1.4;cursor:pointer}.prep-row:last-child{border-bottom:none}.prep-row input{width:17px;height:17px;accent-color:#168c78;flex:none;margin:2px 0 0}
+.prep-copy{display:block;flex:1;min-width:0}.prep-copy b{display:block;font-size:12.5px;color:#1b3d37}.prep-copy small{display:block;font-size:11.5px;color:var(--muted);margin-top:3px}.prep-row.checked .prep-copy b{text-decoration:line-through;color:#80938b}.prep-row.checked .prep-copy small{opacity:.65}
+.prep-tag{display:inline-block;margin-top:5px;background:#fff0db;color:#975c24;font-size:10px;padding:2px 7px;border-radius:6px;font-weight:700}
+.prep-remove{align-self:flex-start;border:0;background:#f7efee;color:#9c4e46;padding:4px 8px;border-radius:7px;font-size:12px;flex:none}
+.prep-empty{font-size:12px;padding:15px;color:#72867e}.prep-milestones{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px;margin:16px 0 22px}
+.prep-milestone{border-radius:13px;padding:13px;background:#fff;border:1px solid var(--line);min-width:0}.prep-milestone b{display:block;color:#155e58;font-size:12px}.prep-milestone span{display:block;color:#647b72;font-size:11px;margin-top:4px}
+.prep-add{margin-top:20px;border:1px solid #bfd9c9;background:#f5faf7;border-radius:17px;padding:18px}.prep-add h3{margin:0 0 12px;font-size:15px}.prep-add-grid{display:grid;grid-template-columns:minmax(0,1fr) 170px auto;gap:9px;align-items:end}.prep-add label{display:block;font-size:11px;color:#42695f;font-weight:700}.prep-add input,.prep-add select{margin-top:6px;padding:11px;border:1px solid #c8d9cf;border-radius:10px;background:#fff;width:100%;font-size:13px;min-width:0}.prep-add .btn{white-space:nowrap}
+.prep-bottom{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;margin:14px 0;color:var(--muted);font-size:11px}
+.prep-bottom .btn{font-size:11px}
+.prep-quick{font-size:12px}.prep-quick b{font-size:18px;color:#155e58}.prep-quick a{color:var(--teal);font-weight:750}
+@media(max-width:900px){.prep-grid{grid-template-columns:1fr}.prep-milestones{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.prep-area{padding-top:26px}.prep-summary{padding:14px}.prep-progress-stat{flex-basis:110px}.prep-progress-stat strong{font-size:25px}.prep-add-grid{grid-template-columns:1fr}.prep-milestones{grid-template-columns:repeat(2,minmax(0,1fr))}.prep-milestone{padding:11px}.prep-list{padding:5px 12px}.prep-row{padding:12px 0}}
+@media print{.prep-area{page-break-before:always}.prep-card{break-inside:avoid}.prep-add,.prep-filters,.prep-remove,.prep-bottom .btn{display:none!important}.prep-grid{grid-template-columns:1fr 1fr}.prep-card:not([open])>.prep-list{display:block!important}}
+
 </style>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -91,6 +122,7 @@
 <div class="toolbar" role="toolbar" aria-label="Thao tác kế hoạch">
   <button class="btn primary" data-action="add-day-end">＋ Thêm ngày</button>
   <button class="btn" data-action="scroll-hotels">🛏️ Khách sạn & ngân sách</button>
+  <a class="btn soft" href="#prepPlanner">✅ Checklist gia đình</a>
   <button class="btn soft" data-action="export-html">↓ Xuất HTML đã chỉnh</button>
   <button class="btn" data-action="export">↓ Sao lưu JSON</button>
   <button class="btn" data-action="import">↑ Nhập kế hoạch</button>
@@ -122,6 +154,7 @@
     </section>
     <section id="countdownAlert" class="panel side-callout"></section>
     <section class="panel" id="hotelQuick"><h3>🛏️ Khách sạn</h3><p class="hint">Đang tải danh sách lưu trú...</p></section>
+    <section class="panel" id="prepQuick"><h3>✅ Chuẩn bị gia đình</h3><p class="hint">Đang tải checklist...</p></section>
     <section class="panel">
       <h3>☁ Lưu ý theo mùa & lái xe</h3>
       <ul class="side-list"><li><b>Nghỉ lái xe:</b> khoảng 150–200 km hoặc 2 giờ/lần. Không cố chạy đủ km nếu mệt.</li><li><b>Cuối tháng 12:</b> Huế và Hội An có thể mưa; ưu tiên lịch có phương án trong nhà.</li><li><b>Phong Nha:</b> hang động và đường vào phụ thuộc mưa, ngập.</li><li><b>Countdown Vinh:</b> pháo hoa mới ở mức dự kiến, cần kiểm tra lịch chính thức.</li><li><b>Điều chỉnh tuyến:</b> tự kiểm tra lại đường, số km và lối vào trạm nghỉ sau khi đổi điểm đến.</li></ul>
@@ -142,8 +175,34 @@
   <div id="hotelOverview" class="hotel-summary" aria-live="polite"></div>
   <div id="hotelGroups" class="hotel-grid"></div>
 </section>
+
+<section id="prepPlanner" class="prep-area" aria-label="Checklist chuẩn bị cho gia đình">
+  <div class="section-top"><div><div class="kicker">FAMILY TRAVEL / CHUẨN BỊ TRƯỚC NGÀY ĐI</div><h2>Checklist gia đình</h2><p>Xe Peugeot 408 · 2 người lớn · bé 10 tuổi & 3 tuổi · 8 ngày, 7 đêm.</p></div></div>
+  <div class="prep-intro">✓ Đánh dấu các việc đã xong. Website <b>tự lưu trên thiết bị</b>; trạng thái checklist được kèm trong <b>JSON và HTML xuất ra</b> cùng lịch trình. Không đồng bộ tự động giữa hai điện thoại.</div>
+  <div id="prepOverview" class="prep-summary" aria-live="polite"></div>
+  <div class="prep-filters" role="group" aria-label="Lọc checklist">
+    <button type="button" data-prep-filter="all" class="is-active">Tất cả</button>
+    <button type="button" data-prep-filter="pending">Chưa xong</button>
+    <button type="button" data-prep-filter="done">Đã xong</button>
+  </div>
+  <div id="prepGroups" class="prep-grid"></div>
+  <div class="section-top" style="margin-top:30px"><div><div class="kicker">BEFORE DEPARTURE / MỐC CHUẨN BỊ</div><h2>Lịch chuẩn bị trước ngày đi</h2><p>Các ngày bên dưới tự dịch khi bạn đổi ngày khởi hành trong lịch trình.</p></div></div>
+  <div id="prepMilestones" class="prep-milestones"></div>
+  <form id="prepAddForm" class="prep-add">
+    <h3>＋ Thêm việc riêng của gia đình</h3>
+    <div class="prep-add-grid">
+      <label>Việc cần làm<input id="prepNewTitle" name="title" type="text" required maxlength="180" placeholder="VD: Mang sữa, bình nước riêng của bé"></label>
+      <label>Nhóm<select id="prepNewGroup" name="group">
+        <option value="car">Xe & lái xe</option><option value="booking">Giấy tờ & lưu trú</option><option value="clothes">Quần áo & hành lý</option><option value="children">Hai bé & đồ trên xe</option><option value="health">Y tế & khẩn cấp</option><option value="final">Trước khi xuất phát</option>
+      </select></label>
+      <button type="submit" class="btn primary">Thêm việc</button>
+    </div>
+  </form>
+  <div class="prep-bottom"><span>⚠ Thuốc cho trẻ, ghế an toàn và điều kiện đường sá cần xác nhận theo thực tế trước khi đi.</span><button class="btn" id="prepReset" type="button">↺ Bỏ toàn bộ dấu tích</button></div>
+</section>
+
 </main>
-<footer class="footer"><span>WAYPOINT · Kế hoạch cá nhân, có thể hoạt động offline. Không gửi thông tin lên máy chủ.</span><span>Dữ liệu tuyến và giờ di chuyển mang tính tham khảo · Vui lòng ưu tiên an toàn.</span></footer>
+<footer class="footer"<span>WAYPOINT · Kế hoạch cá nhân, có thể hoạt động offline. Không gửi thông tin lên máy chủ.</span><span>Dữ liệu tuyến và giờ di chuyển mang tính tham khảo · Vui lòng ưu tiên an toàn.</span></footer>
 <div class="modal-cover" id="modalCover" hidden role="presentation">
   <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="modal-top"><h2 id="modalTitle">Chỉnh sửa</h2><button class="iconbtn" data-action="close-modal" aria-label="Đóng">✕</button></div>
@@ -161,7 +220,7 @@ const CATEGORIES={drive:['🚙','Di chuyển'],rest:['☕','Dừng nghỉ'],food
 let uid=0;const makeId=()=>`p${Date.now().toString(36)}${(++uid).toString(36)}`;
 const act=(title,kind,duration,km=0,place='',note='',extra={})=>({id:makeId(),title,kind,duration,km,place,note,must:false,fixedTime:'',...extra});
 const day=(title,from,to,overnight,start,km,summary,activities)=>({id:makeId(),title,from,to,overnight,start,km,summary,activities});
-function seed(){return {version:2,startDate:'2026-12-26',days:[
+function seed(){return {version:4,prepChecklist:{done:{},custom:[]},startDate:'2026-12-26',days:[
  day('Tiến thẳng về Đà Nẵng','Hà Nội','Đà Nẵng','Đà Nẵng','04:30',775,'Ngày lái dài nhất; chỉ tiếp tục nếu đủ sức và đường an toàn.',[
   act('Lái Hà Nội → trạm nghỉ Thanh Hóa','drive',180,185,'Trạm Mai Sơn – QL45','Quãng đường và giờ chỉ ước tính; cần kiểm tra lối vào theo chiều Nam.'),
   act('Nghỉ sáng, ăn nhẹ, đổi người lái','rest',30,0,'Thanh Hóa','Nhà vệ sinh, uống nước và đi lại vận động.'),
@@ -230,7 +289,7 @@ function seed(){return {version:2,startDate:'2026-12-26',days:[
   act('Lái xe về Hà Nội','drive',120,105,'Hà Nội')])
 ]};}
 const clone=o=>JSON.parse(JSON.stringify(o));
-function normalize(raw){if(!raw||!Array.isArray(raw.days)||raw.days.length>100||raw.days.length<1)throw Error('Định dạng kế hoạch không hợp lệ hoặc quá nhiều ngày.');if(!/^\d{4}-\d{2}-\d{2}$/.test(raw.startDate||''))throw Error('Ngày khởi hành không hợp lệ.');return {version:3,startDate:raw.startDate,hotelPicks:(raw.hotelPicks&&typeof raw.hotelPicks==='object'&&!Array.isArray(raw.hotelPicks))?raw.hotelPicks:{},days:raw.days.map(d=>{if(!d||!Array.isArray(d.activities)||d.activities.length>100)throw Error('Dữ liệu ngày không hợp lệ.');return {id:String(d.id||makeId()),title:String(d.title||'Ngày tự do').slice(0,180),from:String(d.from||'').slice(0,100),to:String(d.to||'').slice(0,100),overnight:String(d.overnight||'').slice(0,100),start:/^\d{2}:\d{2}$/.test(d.start||'')?d.start:'08:00',km:Math.max(0,Math.min(5000,Number(d.km)||0)),summary:String(d.summary||'').slice(0,750),activities:d.activities.map(a=>({id:String(a.id||makeId()),title:String(a.title||'Hoạt động').slice(0,180),kind:CATEGORIES[a.kind]?a.kind:'visit',duration:Math.max(5,Math.min(1440,Number(a.duration)||30)),km:Math.max(0,Math.min(2000,Number(a.km)||0)),place:String(a.place||'').slice(0,240),note:String(a.note||'').slice(0,1000),must:Boolean(a.must),fixedTime:/^([01]\d|2[0-3]):[0-5]\d$/.test(a.fixedTime||'')?a.fixedTime:''}))};})};}
+function normalize(raw){if(!raw||!Array.isArray(raw.days)||raw.days.length>100||raw.days.length<1)throw Error('Định dạng kế hoạch không hợp lệ hoặc quá nhiều ngày.');if(!/^\d{4}-\d{2}-\d{2}$/.test(raw.startDate||''))throw Error('Ngày khởi hành không hợp lệ.');return {version:4,startDate:raw.startDate,prepChecklist:(raw.prepChecklist && typeof raw.prepChecklist==='object' && !Array.isArray(raw.prepChecklist))?raw.prepChecklist:{done:{},custom:[]},hotelPicks:(raw.hotelPicks&&typeof raw.hotelPicks==='object'&&!Array.isArray(raw.hotelPicks))?raw.hotelPicks:{},days:raw.days.map(d=>{if(!d||!Array.isArray(d.activities)||d.activities.length>100)throw Error('Dữ liệu ngày không hợp lệ.');return {id:String(d.id||makeId()),title:String(d.title||'Ngày tự do').slice(0,180),from:String(d.from||'').slice(0,100),to:String(d.to||'').slice(0,100),overnight:String(d.overnight||'').slice(0,100),start:/^\d{2}:\d{2}$/.test(d.start||'')?d.start:'08:00',km:Math.max(0,Math.min(5000,Number(d.km)||0)),summary:String(d.summary||'').slice(0,750),activities:d.activities.map(a=>({id:String(a.id||makeId()),title:String(a.title||'Hoạt động').slice(0,180),kind:CATEGORIES[a.kind]?a.kind:'visit',duration:Math.max(5,Math.min(1440,Number(a.duration)||30)),km:Math.max(0,Math.min(2000,Number(a.km)||0)),place:String(a.place||'').slice(0,240),note:String(a.note||'').slice(0,1000),must:Boolean(a.must),fixedTime:/^([01]\d|2[0-3]):[0-5]\d$/.test(a.fixedTime||'')?a.fixedTime:''}))};})};}
 let state;
 try{const saved=localStorage.getItem(planStorageKey);state=saved?normalize(JSON.parse(saved)):(embeddedPlan?normalize(JSON.parse(embeddedPlan.textContent)):seed());}catch(e){try{state=embeddedPlan?normalize(JSON.parse(embeddedPlan.textContent)):seed()}catch(again){state=seed()}}
 let dialogContext=null,toastTimer=0,draggingDay=null;
@@ -470,5 +529,153 @@ document.addEventListener('change',event=>{
 renderHotels();
 })();
 </script>
+
+<script>
+(function(){
+'use strict';
+var PREP_GROUPS=[
+{id:'car',title:'Xe & an toàn trên đường',icon:'🚙',items:[
+{id:'car-inspect',title:'Kiểm tra lốp, phanh, gạt mưa, đèn, dầu và nước làm mát.',note:'Bơm lốp theo thông số xe khi chở đủ hành lý; kiểm tra dụng cụ bơm/vá.',important:true},
+{id:'car-seat3',title:'Lắp ghế an toàn phù hợp cho bé 3 tuổi.',note:'Đúng chiều cao/cân nặng, lắp chắc chắn và kiểm tra dây đai.',important:true},
+{id:'car-belt10',title:'Kiểm tra dây an toàn cho bé 10 tuổi.',note:'Nếu dây chưa ôm đúng vai và hông, dùng ghế nâng phù hợp.',important:true},
+{id:'car-rest',title:'Chuẩn bị kế hoạch nghỉ mỗi khoảng 2 giờ hoặc 150–200 km.',note:'Ưu tiên hai người thay nhau lái; nếu mệt phải dừng sớm, không cố đến Đà Nẵng.',important:true},
+{id:'car-toll',title:'Kiểm tra ETC, đổ xăng và lưu điểm nghỉ trên tuyến.',note:'Không mặc định trạm cao tốc nào cũng có xăng hoặc nhà hàng.'}
+]},
+{id:'booking',title:'Giấy tờ, khách sạn & kế hoạch',icon:'🧾',items:[
+{id:'docs',title:'Mang GPLX, đăng ký xe, giấy kiểm định và bảo hiểm còn hiệu lực.',note:'Lưu ảnh dự phòng nếu cần; mang bản giấy theo quy định.'},
+{id:'hotels',title:'Xác nhận các phòng đủ 2 người lớn + 2 trẻ (10 và 3 tuổi).',note:'Hỏi giường/phụ thu bé 10 tuổi, ăn sáng, đỗ xe, điều kiện hủy.',important:true},
+{id:'maps',title:'Tải bản đồ offline và lưu điểm đến/khách sạn.',note:'Nhớ địa điểm Vũng Chùa, Kim Liên và quảng trường Countdown Vinh.'},
+{id:'plan-backup',title:'Kiểm tra lịch Vono, sao lưu JSON trước khi đi.',note:'Dữ liệu lưu trên từng thiết bị; xuất JSON hoặc HTML để chia sẻ.'},
+{id:'countdown',title:'Xác nhận Countdown/pháo hoa Vinh và đường cấm xe đêm 31/12.',note:'Pháo hoa chưa được bảo đảm; chọn khách sạn có thể đi bộ nếu có sự kiện.'}
+]},
+{id:'clothes',title:'Quần áo & hành lý',icon:'🧳',items:[
+{id:'adult-clothes',title:'Quần áo người lớn: 5–6 bộ và 2 bộ đồ ngủ/người.',note:'Có thể giặt một lần giữa chuyến thay vì mang quá nhiều.'},
+{id:'kid10-clothes',title:'Quần áo bé 10 tuổi: 6–8 bộ và 2 bộ đồ ngủ.',note:'Nên có thêm 1 bộ dễ lấy trên xe.'},
+{id:'kid3-clothes',title:'Quần áo bé 3 tuổi: 9–10 bộ và 2 bộ đồ ngủ.',note:'Để riêng 2 bộ thay nhanh trong khoang hành khách.'},
+{id:'rain-warm',title:'Áo khoác, áo mưa, tất và đồ giữ ấm cho cả bốn người.',note:'Cần áo chống gió/mưa khi tới Huế, Hội An hoặc về miền Bắc.'},
+{id:'walking-shoes',title:'Giày đế bám chống trượt và dép cho mỗi người.',note:'Dùng khi đi phố cổ, Đại Nội và hang động.'},
+{id:'laundry',title:'Túi đồ bẩn, túi chống nước và khăn nhỏ.',note:'Chia hành lý theo từng thành viên để đổi khách sạn nhanh.'}
+]},
+{id:'children',title:'Hai bé & đồ dùng trên xe',icon:'🧸',items:[
+{id:'child-readybag',title:'Soạn túi dễ lấy cho hai bé trên xe.',note:'2 bộ đồ bé 3 tuổi, 1 bộ bé 10 tuổi, khăn ướt, giấy, túi nôn và chăn mỏng.',important:true},
+{id:'child-diapers',title:'Bỉm nếu còn dùng, khăn ướt, kem chống hăm và túi rác.',note:'Đặt một ít trong túi A, không để toàn bộ ở cốp.'},
+{id:'child-entertain',title:'Mang sách, đồ chơi nhỏ và nội dung giải trí đã tải sẵn.',note:'Có tai nghe phù hợp; tránh các vật nhỏ dễ thất lạc.'},
+{id:'child-food',title:'Chuẩn bị đồ ăn nhẹ và 4–6 lít nước cho ngày lái dài.',note:'Đây là lượng mang theo/dự phòng cho cả xe, bổ sung nước khi dừng.'},
+{id:'child-countdown',title:'Chuẩn bị áo ấm và đồ giảm ồn cho bé đêm giao thừa.',note:'Để thông tin liên lạc của bố mẹ trong túi; sẵn sàng về phòng sớm.'}
+]},
+{id:'health',title:'Y tế & khẩn cấp',icon:'🩹',items:[
+{id:'med-thermometer',title:'Túi y tế: nhiệt kế, nước muối, ORS, băng gạc và sát khuẩn.',note:'Chỉ dùng thuốc đúng chỉ định và độ tuổi, cân nặng.'},
+{id:'med-personal',title:'Mang thuốc đang dùng, toa thuốc và thông tin dị ứng nếu có.',note:'Thuốc hạ sốt/thuốc say xe cho trẻ cần được tư vấn phù hợp trước khi dùng.',important:true},
+{id:'emergency-contact',title:'Lưu số liên hệ khẩn cấp, số bảo hiểm/cứu hộ và bệnh viện gần điểm ngủ.',note:'Chia sẻ tuyến đường và thời gian dự kiến cho người thân.'},
+{id:'weather-check',title:'Kiểm tra mưa lớn, đường đèo, tình trạng hang động và cảnh báo thời tiết.',note:'Đổi sang tham quan trong nhà nếu Huế/Phong Nha có thời tiết xấu.'}
+]},
+{id:'final',title:'Chốt trước ngày xuất phát',icon:'✅',items:[
+{id:'devices',title:'Sạc điện thoại, pin dự phòng, cáp sạc xe và thiết bị định vị.',note:'Lưu lịch trình và địa chỉ điểm nghỉ để truy cập khi mạng yếu.'},
+{id:'cash',title:'Chuẩn bị 2–3 triệu đồng tiền mặt và phương thức thanh toán dự phòng.',note:'Không cần giữ toàn bộ tiền ở cùng một túi.'},
+{id:'home',title:'Kiểm tra khóa cửa, điện, nước, bếp và đồ dùng trong nhà.',note:'Nhờ người thân hỗ trợ nếu cần.'},
+{id:'sleep',title:'Ngủ đủ trước ngày khởi hành; kiểm tra sức khỏe người lái.',note:'Ngày 26/12 có quãng đường rất dài; không lái khi buồn ngủ.',important:true},
+{id:'go-bags',title:'Đặt riêng túi đồ trên xe, hành lý khách sạn và túi y tế.',note:'Cần lấy gì khi bé mệt thì không phải dỡ hành lý ở cốp.'}
+]}];
+var PREP_FILTER='all';
+function ensurePrep(){
+  var p=state.prepChecklist;
+  if(!p||typeof p!=='object'||Array.isArray(p))p=state.prepChecklist={done:{},custom:[]};
+  if(!p.done||typeof p.done!=='object'||Array.isArray(p.done))p.done={};
+  if(!Array.isArray(p.custom))p.custom=[];
+  p.custom=p.custom.filter(function(x){return x&&typeof x==='object'&&typeof x.id==='string'&&typeof x.title==='string';}).slice(0,60).map(function(x){
+    return {id:x.id.slice(0,80),group:PREP_GROUPS.some(function(g){return g.id===x.group;})?x.group:'final',title:x.title.slice(0,180)};
+  });
+  return p;
+}
+function prepItemsFor(g,p){
+  return g.items.concat(p.custom.filter(function(c){return c.group===g.id;}).map(function(c){return {id:c.id,title:c.title,note:'Việc do bạn tự thêm',custom:true};}));
+}
+function prepStats(p){
+  var total=0,done=0;
+  PREP_GROUPS.forEach(function(g){prepItemsFor(g,p).forEach(function(it){total++;if(p.done[it.id])done++;});});
+  return {total:total,done:done,pending:total-done};
+}
+function renderPrep(){
+  var root=document.getElementById('prepPlanner');if(!root)return;
+  var p=ensurePrep(),stats=prepStats(p);
+  var percent=Math.round(stats.done/Math.max(stats.total,1)*100);
+  var overview=document.getElementById('prepOverview');
+  overview.innerHTML='<div class="prep-progress-stat"><strong>'+stats.done+' / '+stats.total+'</strong><small>Việc đã chuẩn bị</small></div>'
+  +'<div class="prep-progress-main"><div class="prep-progress-bar" role="progressbar" aria-label="Tiến độ chuẩn bị" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+percent+'"><span style="width:'+percent+'%"></span></div><p>'+percent+'% hoàn thành · còn '+stats.pending+' việc cần làm</p></div>';
+  var open={};
+  document.querySelectorAll('.prep-card[data-group]').forEach(function(d){open[d.dataset.group]=d.open;});
+  document.getElementById('prepGroups').innerHTML=PREP_GROUPS.map(function(g){
+    var all=prepItemsFor(g,p),groupDone=all.filter(function(t){return Boolean(p.done[t.id]);}).length);
+    var filtered=all.filter(function(it){return PREP_FILTER==='all'||(PREP_FILTER==='done' ? Boolean(p.done[it.id]):!p.done[it.id]);});
+    var lines=filtered.map(function(it){
+      var checked=Boolean(p.done[it.id]);
+      return '<div class="prep-row'+(checked?' checked':'')+'"><label class="prep-row" style="flex:1;border:0;padding:0">'
+        +'<input type="checkbox" data-prep-check="'+esc(it.id)+'" '+(checked?'checked':'')+' aria-label="'+esc(it.title)+'">'
+        +'<span class="prep-copy"><b>'+esc(it.title)+'</b>'+(it.note?'<small>'+esc(it.note)+'</small>':'')+(it.important?'<span class="prep-tag">Ưu tiên an toàn</span>':'')+'</span>'
+        +'</label>'+(it.custom?'<button type="button" class="prep-remove" data-prep-remove="'+esc(it.id)+'" title="Xóa việc tự thêm" aria-label="Xóa '+esc(it.title)+'">✕</button>':'')+'</div>';
+    }).join('');
+    return '<details class="prep-card" data-group="'+g.id+'" '+(Object.prototype.hasOwnProperty.call(open,g.id)?(open[g.id]?'open':''):'open')+'>'
+      +'<summary><span class="prep-icon">'+g.icon+'</span><span class="prep-heading"><strong>'+esc(g.title)+'</strong><small>'+groupDone+' / '+all.length+' việc đã xong</small></span><span class="prep-chevron">›</span></summary>'
+      +'<div class="prep-list">'+(lines||'<div class="prep-empty">Không có công việc trong bộ lọc này.</div>')+'</div></details>';
+  }).join('');
+  document.querySelectorAll('[data-prep-filter]').forEach(function(b){b.classList.toggle('is-active',b.dataset.prepFilter===PREP_FILTER);});
+  document.getElementById('prepMilestones').innerHTML=[
+    [-17,-8,'Kiểm tra xe, ghế an toàn, hỏi phòng'],
+    [-7,-4,'Mua đồ còn thiếu, chia hành lý'],
+    [-3,-2,'Xem thời tiết, xác nhận nơi ở & đường'],
+    [-1,-1,'Đổ xăng, ETC, sạc thiết bị, ngủ sớm'],
+    [0,0,'Kiểm tra cuối và khởi hành']
+  ].map(function(row){
+    var d1=shortDate(addDays(state.startDate,row[0])),d2=shortDate(addDays(state.startDate,row[1]));
+    return '<div class="prep-milestone"><b>'+d1+(d1===d2?'':' – '+d2)+'</b><span>'+esc(row[2])+'</span></div>';
+  }).join('');
+  var quick=document.getElementById('prepQuick');
+  if(quick)quick.innerHTML='<h3>✅ Chuẩn bị gia đình</h3><p class="prep-quick"><b>'+stats.done+'/'+stats.total+' việc</b><br><span>Còn '+stats.pending+' việc · tự lưu trên thiết bị</span><br><a href="#prepPlanner">Xem / đánh dấu checklist ↗</a></p>';
+}
+var previousTripRender=render;
+render=function(){previousTripRender();renderPrep();};
+var previousTripSummary=plainSummary;
+plainSummary=function(){
+  var p=ensurePrep(),stats=prepStats(p),out=previousTripSummary()+'\nCHECKLIST CHUẨN BỊ: '+stats.done+'/'+stats.total+' việc đã hoàn thành\n';
+  PREP_GROUPS.forEach(function(g){out+='\n'+g.title+'\n';prepItemsFor(g,p).forEach(function(it){out+=(p.done[it.id]?'[x] ':'[ ] ')+it.title+'\n';});});
+  return out;
+};
+document.getElementById('prepPlanner').addEventListener('change',function(event){
+  var t=event.target;
+  if(!t.matches('[data-prep-check]'))return;
+  var id=t.getAttribute('data-prep-check'), p=ensurePrep();
+  var valid=PREP_GROUPS.some(function(g){return g.items.some(function(it){return it.id===id;});})||p.custom.some(function(it){return it.id===id;});
+  if(!valid)return;
+  p.done[id]=Boolean(t.checked);
+  save();
+  renderPrep();
+});
+document.getElementById('prepPlanner').addEventListener('click',function(event){
+  var btn=event.target.closest('[data-prep-filter],[data-prep-remove]');
+  if(!btn)return;
+  if(btn.hasAttribute('data-prep-filter')){PREP_FILTER=btn.dataset.prepFilter;renderPrep();return;}
+  if(btn.hasAttribute('data-prep-remove')){
+    var id=btn.dataset.prepRemove,p=ensurePrep();
+    p.custom=p.custom.filter(function(it){return it.id!==id;});delete p.done[id];
+    save();renderPrep();notify('Đã xóa việc tự thêm.');
+  }
+});
+document.getElementById('prepAddForm').addEventListener('submit',function(event){
+  event.preventDefault();
+  var p=ensurePrep(),form=event.currentTarget,field=form.elements.title, title=String(field.value||'').trim(),group=form.elements.group.value;
+  if(!title)return;
+  if(p.custom.length>=60){notify('Danh sách việc tự thêm đã đạt giới hạn 60 mục.');return;}
+  var id='custom-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,8);
+  p.custom.push({id:id,group:PREP_GROUPS.some(function(g){return g.id===group;})?group:'final',title:title.slice(0,180)});
+  field.value='';save();PREP_FILTER='all';renderPrep();notify('Đã thêm việc vào checklist.');
+});
+document.getElementById('prepReset').addEventListener('click',function(){
+  if(!confirm('Bỏ toàn bộ dấu tích checklist? Việc tự thêm sẽ được giữ lại.'))return;
+  ensurePrep().done={};save();PREP_FILTER='all';renderPrep();notify('Đã đặt lại trạng thái checklist.');
+});
+ensurePrep();renderPrep();save();
+})();
+</script>
+
 </body>
 </html>
