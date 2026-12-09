@@ -1,26 +1,21 @@
-# Vono — Roadtrip miền Trung 2026–2027
+# Vono — Roadtrip Planner
 
-Ứng dụng lập lịch trình tự túc cho chuyến Hà Nội → Đà Nẵng → Hội An → Huế → Phong Nha → Đồng Hới → Vũng Chùa → Nam Đàn → Vinh → Ninh Bình → Hà Nội, khởi hành 26/12/2026.
+Ứng dụng HTML tĩnh cho chuyến roadtrip gia đình miền Trung (26/12/2026 – 02/01/2027).
 
-## Tính năng
-- Tăng/giảm số đêm ở từng điểm; tự cập nhật ngày những chặng sau.
-- Thêm, sửa, xóa, di chuyển ngày và hoạt động; tự cập nhật timeline theo thời lượng.
-- Cảnh báo lái xe quá ~150–200 km không nghỉ; lưu các điểm viếng Vũng Chùa và quê Bác.
-- Cảnh báo nếu lịch thay đổi khiến Countdown Vinh không rơi vào ngày 31/12.
-- Lưu tự động trên thiết bị, xuất/nhập JSON, xuất HTML để chia sẻ, in PDF.
-- Responsive cho iPhone và desktop; có service worker hỗ trợ offline sau khi mở trực tuyến.
+## Triển khai GitHub Pages (không cần build CI/CD)
 
-## Chạy trang
-Mở `docs/index.html` trong trình duyệt, hoặc GitHub Pages tại:
-https://nhduong29.github.io/vono/ (chỉ hoạt động khi GitHub Pages được bật và deploy thành công).
+Website là HTML/CSS/JavaScript thuần; không cần chạy npm, không có bước build trên GitHub Actions. Bản có thể chạy trực tiếp được commit trong `docs/` trên nhánh `master`.
 
-## Deploy
-Workflow: `.github/workflows/roadtrip-pages.yml`. Trong GitHub chọn
-**Settings → Pages → Build and deployment → Source: GitHub Actions**.
-Xem kết quả trong tab **Actions** của repository.
+GitHub Pages: **Settings → Pages → Build and deployment → Deploy from a branch → Branch `master`, folder `/docs`**. GitHub có thể vẫn hiển thị workflow hệ thống tên “pages build and deployment” khi xuất bản; đó là quy trình nội bộ của GitHub Pages, không phải workflow tự xây dựng ứng dụng.
 
-**Lưu ý:** repo hiện có thể là Private. GitHub Pages từ repo Private cần gói GitHub hỗ trợ; tuyệt đối không cần công khai repository nếu không muốn. Website GitHub Pages thông thường là công khai dù mã nguồn ở repo Private.
+Địa chỉ: https://nhduong29.github.io/vono/
 
-Dữ liệu bạn chỉnh sửa được lưu trong `localStorage` của từng thiết bị/trình duyệt, không đồng bộ giữa các máy. Hãy xuất JSON để sao lưu trước khi đổi thiết bị hoặc xóa dữ liệu trình duyệt.
+## Chức năng
 
-Các giờ chạy xe, khoảng cách, lịch lễ hội/Countdown và điều kiện hang động là dự kiến, cần xác nhận thực tế sát ngày đi.
+- Điều chỉnh lịch trình, ngày và thời lượng lưu trú linh hoạt.
+- Danh sách 18 khách sạn tại Đà Nẵng, Hội An, Huế, Đồng Hới, Vinh, Ninh Bình; điểm đánh giá, giá tham khảo và mức dự trù gia đình, link tìm giá đúng 2 người lớn + 2 trẻ (10 và 3 tuổi), bản đồ và ghi chú riêng.
+- Theo dõi khách sạn đã chọn, giá/đêm, trạng thái hỏi phòng/đã đặt; dự trù tổng tiền lưu trú theo số đêm đã chỉnh.
+- Tự lưu trên trình duyệt của từng thiết bị, xuất/nhập JSON để sao lưu hoặc mang sang thiết bị khác.
+- Sử dụng offline sau khi tải lần đầu (service worker).
+
+**Giá khách sạn là giá tham khảo/ước tính, không phải giá xác nhận cho các ngày nghỉ lễ.** Cần kiểm tra điều kiện phòng dành cho cả bốn người và phụ phí trẻ em trước khi đặt.
