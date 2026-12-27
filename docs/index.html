@@ -286,7 +286,7 @@ try{
       const previous=JSON.parse(localStorage.getItem(LEGACY_STORE)||'null');
       if(previous&&typeof previous==='object'){
         if(previous.prepChecklist&&typeof previous.prepChecklist==='object'&&!Array.isArray(previous.prepChecklist))state.prepChecklist=previous.prepChecklist;
-        if(previous.hotelPicks&&typeof previous.hotelPicks==='object'&&!Array.isArray(previous.hotelPicks))state.hotelPicks=previous.hotelPicks;
+        if(previous.hotelPicks&&typeof previous.hotelPicks==='object'&&!Array.isArray(previous.hotelPicks)){state.hotelPicks=Object.fromEntries(Object.entries(previous.hotelPicks).filter(([city,p])=>p&&typeof p==='object').map(([city,p])=>[city,{...p,status:'considering',note:((typeof p.note==='string'?p.note+' | ':'')+'Kiểm tra lại đặt phòng do đổi ngày 31/12–05/01').slice(0,1000)}]));}
       }
     }catch(e){}
   }
