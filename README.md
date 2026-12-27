@@ -1,6 +1,17 @@
 # Vono — Roadtrip Planner
 
-Ứng dụng HTML tĩnh cho chuyến roadtrip gia đình miền Trung (26/12/2026 – 02/01/2027).
+Ứng dụng HTML tĩnh cho chuyến roadtrip gia đình miền Trung (31/12/2026 – 05/01/2027).
+
+## Lịch trình hiện tại
+
+- 31/12: Trưa Hà Nội → Vinh, Countdown 21:00 và pháo hoa dự kiến 00:00 ngày 01/01 tại Quảng trường Hồ Chí Minh.
+- 01/01: Vinh → Kim Liên → Vũng Chùa (ưu tiên trước 17:00) → Đồng Hới.
+- 02/01: Đồng Hới → động Thiên Đường nếu mở cửa, thời tiết an toàn → Huế.
+- 03/01: Huế → Đà Nẵng → đêm Hội An.
+- 04/01: Hội An → Đồng Hới.
+- 05/01: Đồng Hới → Hà Nội, ngày lái dài khoảng 500 km.
+
+**Đã đổi khóa lưu trữ của website cho lịch 31/12** để trình duyệt cũ tự dùng lịch mới. Các mục checklist đã đánh dấu và lựa chọn khách sạn cũ được chuyển sang lịch mới nếu có; lịch cũ vẫn được lưu trên thiết bị dưới khóa cũ để không bị xóa. Đây không phải đồng bộ giữa các thiết bị.
 
 ## Triển khai GitHub Pages (không cần build CI/CD)
 
