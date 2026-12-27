@@ -101,7 +101,7 @@
   <meta name="apple-mobile-web-app-title" content="Roadtrip">
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="apple-touch-icon" href="./icon.svg">
-  <meta property="og:title" content="Roadtrip miền Trung · 26/12/2026 – 02/01/2027">
+  <meta property="og:title" content="Roadtrip miền Trung · 31/12/2026 – 05/01/2027">
   <meta property="og:description" content="Lịch trình roadtrip linh hoạt từ Hà Nội tới Đà Nẵng và quay về qua miền Trung. Chỉnh sửa theo ngày, hoạt động và thời lượng.">
 </head>
 <body>
@@ -114,8 +114,8 @@
   <div class="hero-copy">
     <div class="eyebrow">KẾ HOẠCH GIA ĐÌNH · CHỈNH SỬA TỰ DO</div>
     <h1 id="mainTitle">Đi thật xa. <em>Ở lại thật lâu</em><br>nơi mình thích.</h1>
-    <p>Roadtrip miền Trung · Tự quyết định ở đâu, bao lâu, ăn gì và đi lúc mấy giờ. Mọi ngày phía sau tự động dịch khi bạn thay đổi kế hoạch.</p>
-    <div class="hero-labels"><span>🚙 Hà Nội → Miền Trung → Hà Nội</span><span id="heroDates">26/12/2026 – 02/01/2027</span><span id="heroDuration">8 ngày · 7 đêm</span></div>
+    <p>Khởi hành trưa 31/12 → đón pháo hoa ở Vinh lúc giao thừa → Kim Liên, Vũng Chùa, Đồng Hới, Huế, Đà Nẵng, Hội An → về Hà Nội 05/01. Tự chỉnh ngày và điểm dừng theo sức của gia đình.</p>
+    <div class="hero-labels"><span>🚙 Hà Nội → Miền Trung → Hà Nội</span><span id="heroDates">31/12/2026 – 05/01/2027</span><span id="heroDuration">6 ngày · 5 đêm</span></div>
   </div>
   <div class="hero-map" aria-hidden="true"><svg viewBox="0 0 400 280" fill="none"><path d="M260 -20C380 55 80 88 225 153S270 236 390 288" stroke="#a9dec8" stroke-width="2.5" stroke-dasharray="7 9"/><g fill="#f6d5a3" stroke="#173e3b" stroke-width="6"><circle cx="258" cy="24" r="9"/><circle cx="157" cy="85" r="9"/><circle cx="223" cy="151" r="9"/><circle cx="312" cy="214" r="9"/><circle cx="368" cy="270" r="9"/></g><g fill="#cde7d6" font-family="sans-serif" font-size="12" font-weight="700"><text x="281" y="28">HÀ NỘI</text><text x="85" y="65">VINH</text><text x="241" y="147">HUẾ</text><text x="228" y="198">HỘI AN</text><text x="271" y="251">ĐÀ NẴNG</text></g></svg></div>
 </section>
@@ -136,19 +136,19 @@
     <section class="panel">
       <h3>✳ Thiết lập chuyến đi</h3>
       <label class="date-label" for="startDate">Ngày khởi hành</label>
-      <input class="date-input" id="startDate" type="date" value="2026-12-26">
+      <input class="date-input" id="startDate" type="date" value="2026-12-31">
       <p class="hint">Đổi ngày này sẽ tự dời toàn bộ lịch.</p>
       <div class="stats">
-        <div class="stat"><div id="statDays" class="n">8</div><div class="l">Ngày đi</div></div>
-        <div class="stat"><div id="statNights" class="n">7</div><div class="l">Đêm lưu trú</div></div>
+        <div class="stat"><div id="statDays" class="n">6</div><div class="l">Ngày đi</div></div>
+        <div class="stat"><div id="statNights" class="n">5</div><div class="l">Đêm lưu trú</div></div>
         <div class="stat"><div id="statKm" class="n">1.9k</div><div class="l">Km dự tính*</div></div>
-        <div class="stat"><div id="statEnd" class="n" style="font-size:19px">02/01</div><div class="l">Ngày về</div></div>
+        <div class="stat"><div id="statEnd" class="n" style="font-size:19px">05/01</div><div class="l">Ngày về</div></div>
       </div>
-      <p class="hint">*Quãng đường do bạn ước lượng, không phải chỉ dẫn GPS.</p>
+      <p class="hint">*Quãng đường ước tính, không phải chỉ dẫn GPS. Kiểm tra thời gian thực tế và giới hạn tốc độ.</p>
     </section>
     <section class="panel">
       <h3>⌂ Số đêm ở mỗi nơi</h3>
-      <p class="stay-intro">Bấm + để ở thêm một đêm, hoặc − để rút ngắn. Các ngày phía sau sẽ dịch tự động.</p>
+      <p class="stay-intro">Lịch 31/12–05/01 hiện ưu tiên Countdown Vinh. Bấm + để ở thêm một đêm hoặc − để rút ngắn; các ngày sau sẽ dịch tự động.</p>
       <div id="stays"></div>
       <p class="hint">Muốn bỏ hẳn một điểm đến? Có thể xóa/sửa ngày tương ứng ở lịch bên phải.</p>
     </section>
@@ -170,14 +170,14 @@
 </div>
 
 <section id="hotelPlanner" class="hotel-area" aria-label="Danh sách khách sạn và ngân sách lưu trú">
-  <div class="section-top"><div><div class="kicker">FAMILY STAYS / 2 NGƯỜI LỚN + 2 TRẺ</div><h2>Khách sạn cho từng điểm nghỉ</h2><p>3 lựa chọn mỗi nơi · Chọn khách sạn, sửa giá phòng dự kiến và ghi chú đặt phòng.</p></div></div>
-  <div class="hotel-disclaimer">⚠️ <b>Giá gia đình là dự trù, chưa phải báo giá ngày 26/12–02/01.</b> Các mức tham khảo dựa trên danh sách đã so sánh, không cập nhật theo thời gian thực. Khi đặt, nhập đúng <b>2 người lớn + trẻ 10 tuổi + trẻ 3 tuổi</b>, xác nhận phòng đủ 4 người, phụ thu trẻ em, giường phụ, chỗ đậu ô tô và điều kiện hoàn hủy. Đánh giá được ghi rõ nguồn (Hotels.com, Booking.com hoặc Google Maps).</div>
+  <div class="section-top"><div><div class="kicker">FAMILY STAYS / 2 NGƯỜI LỚN + 2 TRẺ</div><h2>Khách sạn cho từng điểm nghỉ</h2><p>3 lựa chọn mỗi điểm nghỉ · Lịch mới có 5 đêm, trong đó Đồng Hới nghỉ 2 đêm không liên tiếp. Hãy kiểm tra lại giá và phòng đúng ngày.</p></div></div>
+  <div class="hotel-disclaimer">⚠️ <b>Giá gia đình là dự trù, chưa phải báo giá ngày 31/12–05/01.</b> Các mức tham khảo dựa trên danh sách đã so sánh, không cập nhật theo thời gian thực. Khi đặt, nhập đúng <b>2 người lớn + trẻ 10 tuổi + trẻ 3 tuổi</b>, xác nhận phòng đủ 4 người, phụ thu trẻ em, giường phụ, chỗ đậu ô tô và điều kiện hoàn hủy. Đánh giá được ghi rõ nguồn (Hotels.com, Booking.com hoặc Google Maps).</div>
   <div id="hotelOverview" class="hotel-summary" aria-live="polite"></div>
   <div id="hotelGroups" class="hotel-grid"></div>
 </section>
 
 <section id="prepPlanner" class="prep-area" aria-label="Checklist chuẩn bị cho gia đình">
-  <div class="section-top"><div><div class="kicker">FAMILY TRAVEL / CHUẨN BỊ TRƯỚC NGÀY ĐI</div><h2>Checklist gia đình</h2><p>Xe Peugeot 408 · 2 người lớn · bé 10 tuổi & 3 tuổi · 8 ngày, 7 đêm.</p></div></div>
+  <div class="section-top"><div><div class="kicker">FAMILY TRAVEL / CHUẨN BỊ TRƯỚC NGÀY ĐI</div><h2>Checklist gia đình</h2><p>Xe Peugeot 408 · 2 người lớn · bé 10 tuổi & 3 tuổi · 6 ngày, 5 đêm.</p></div></div>
   <div class="prep-intro">✓ Đánh dấu các việc đã xong. Website <b>tự lưu trên thiết bị</b>; trạng thái checklist được kèm trong <b>JSON và HTML xuất ra</b> cùng lịch trình. Không đồng bộ tự động giữa hai điện thoại.</div>
   <div id="prepOverview" class="prep-summary" aria-live="polite"></div>
   <div class="prep-filters" role="group" aria-label="Lọc checklist">
@@ -212,7 +212,8 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
 'use strict';
-const STORE='waypoint-roadtrip-v2-2026';
+const STORE='waypoint-roadtrip-v3-2026-12-31';
+const LEGACY_STORE='waypoint-roadtrip-v2-2026';
 const embeddedPlan=document.getElementById('embeddedPlan');
 const planStorageKey=embeddedPlan?.dataset.key?`${STORE}-${embeddedPlan.dataset.key}`:STORE;
 const DATE_FIXED='2026-12-31';
@@ -220,78 +221,76 @@ const CATEGORIES={drive:['🚙','Di chuyển'],rest:['☕','Dừng nghỉ'],food
 let uid=0;const makeId=()=>`p${Date.now().toString(36)}${(++uid).toString(36)}`;
 const act=(title,kind,duration,km=0,place='',note='',extra={})=>({id:makeId(),title,kind,duration,km,place,note,must:false,fixedTime:'',...extra});
 const day=(title,from,to,overnight,start,km,summary,activities)=>({id:makeId(),title,from,to,overnight,start,km,summary,activities});
-function seed(){return {version:4,prepChecklist:{done:{},custom:[]},startDate:'2026-12-26',days:[
- day('Tiến thẳng về Đà Nẵng','Hà Nội','Đà Nẵng','Đà Nẵng','04:30',775,'Ngày lái dài nhất; chỉ tiếp tục nếu đủ sức và đường an toàn.',[
-  act('Lái Hà Nội → trạm nghỉ Thanh Hóa','drive',180,185,'Trạm Mai Sơn – QL45','Quãng đường và giờ chỉ ước tính; cần kiểm tra lối vào theo chiều Nam.'),
-  act('Nghỉ sáng, ăn nhẹ, đổi người lái','rest',30,0,'Thanh Hóa','Nhà vệ sinh, uống nước và đi lại vận động.'),
-  act('Lái về trạm khu vực Nghệ An','drive',105,110,'Nghi Sơn – Diễn Châu','Kiểm tra tình trạng trạm, không mặc định có cây xăng.'),
-  act('Dừng vệ sinh và nghỉ mắt','rest',25,0,'Nghệ An'),
-  act('Lái đến khu vực Hà Tĩnh','drive',105,110,'Hà Tĩnh'),
-  act('Ăn trưa, nghỉ dài','food',60,0,'Hà Tĩnh','Ưu tiên nơi có chỗ đỗ xe, vệ sinh sạch.'),
-  act('Di chuyển về Quảng Trị','drive',170,175,'Quảng Trị'),
-  act('Nghỉ giải lao trước chặng cuối','rest',25,0,'Quảng Trị'),
-  act('Chặng cuối tới Đà Nẵng','drive',210,195,'Đà Nẵng','Đi qua hầm Hải Vân nếu thời tiết xấu.'),
-  act('Nhận phòng và ăn tối','hotel',90,0,'Đà Nẵng','Không bắt buộc đi chơi tối đầu tiên.')]),
- day('Một ngày khám phá Đà Nẵng','Đà Nẵng','Đà Nẵng','Đà Nẵng','09:00',35,'Ưu tiên hoạt động trong nhà nếu có mưa.',[
-  act('Tham quan Bảo tàng Điêu khắc Chăm','visit',120,0,'Bảo tàng Điêu khắc Chăm, Đà Nẵng'),
-  act('Ăn bánh xèo, nem lụi','food',80,0,'Bánh xèo Bà Dưỡng, Đà Nẵng'),
-  act('Về nghỉ trưa','hotel',140,0,'Đà Nẵng'),
-  act('Bán đảo Sơn Trà – chùa Linh Ứng','visit',130,25,'Chùa Linh Ứng Sơn Trà','Tùy thời tiết; mưa lớn thì bỏ qua.'),
-  act('Ăn tối / dạo sông Hàn','food',140,0,'Sông Hàn, Đà Nẵng'),
-  act('Thời gian tự do và di chuyển đến cầu Rồng','rest',100,0,'Cầu Rồng, Đà Nẵng'),
-  act('Xem cầu Rồng phun lửa (nếu hoạt động)','event',50,0,'Cầu Rồng, Đà Nẵng','Thường 21:00 cuối tuần; kiểm tra lịch trước khi tới.',{fixedTime:'21:00'})]),
- day('Phố cổ Hội An và food tour','Đà Nẵng','Hội An','Hội An','08:30',35,'Đi bộ trong phố cổ; tránh hoạt động sông nếu mưa lớn/ngập.',[
-  act('Đi từ Đà Nẵng đến Hội An','drive',60,35,'Hội An'),
-  act('Ăn bánh mì Hội An','food',45,0,'Bánh mì Phượng, Hội An'),
-  act('Dạo phố cổ, Chùa Cầu, nhà cổ','visit',115,0,'Phố cổ Hội An','Gửi ô tô ở bãi hợp lệ, đi bộ.'),
-  act('Ăn trưa cơm gà','food',70,0,'Cơm gà Bà Nga, Hội An'),
-  act('Nhận phòng, nghỉ trưa','hotel',160,0,'Hội An'),
-  act('Cà phê, khám phá ngõ phố','visit',90,0,'Phố cổ Hội An'),
-  act('Thử cao lầu','food',75,0,'Cao lầu Dì Hát, Hội An'),
-  act('Ngắm đèn lồng sông Hoài','visit',90,0,'Bờ sông Hoài, Hội An','Chỉ đi thuyền khi điều kiện an toàn.')]),
- day('Hội An → Huế, về miền di sản','Hội An','Huế','Huế','08:00',130,'Đường qua hầm Hải Vân, có thể ngắm Lăng Cô nếu trời thuận.',[
-  act('Ăn sáng và trả phòng','food',50,0,'Hội An'),
-  act('Đi Huế qua hầm Hải Vân','drive',155,130,'Huế','Dừng Lăng Cô nếu trời khô ráo.'),
-  act('Ăn trưa cơm niêu','food',80,0,'Cơm niêu Chạn, Huế'),
-  act('Gửi đồ, nghỉ ngắn','hotel',40,0,'Huế'),
-  act('Tham quan Đại Nội','visit',135,0,'Đại Nội Huế','Có thể rút ngắn nếu trời mưa.'),
-  act('Chùa Thiên Mụ','visit',80,0,'Chùa Thiên Mụ, Huế','Tham quan nếu thời tiết cho phép.'),
-  act('Bánh ép, nem lụi hoặc bún bò','food',80,0,'Trung tâm Huế')]),
- day('Huế → Động Thiên Đường → Đồng Hới','Huế','Đồng Hới','Đồng Hới','06:45',290,'Động Thiên Đường chỉ đi khi có thông tin mở cửa, đường an toàn.',[
-  act('Ăn sáng bún bò Huế','food',50,0,'Bún bò Mệ Kéo, Huế'),
-  act('Lái từ Huế về phía Quảng Trị','drive',145,155,'Quảng Trị'),
-  act('Dừng nghỉ, vệ sinh','rest',25,0,'Quảng Trị'),
-  act('Di chuyển đến động Thiên Đường','drive',85,85,'Động Thiên Đường, Phong Nha'),
-  act('Ăn trưa gần khu tham quan','food',65,0,'Phong Nha'),
-  act('Tham quan động Thiên Đường','visit',180,0,'Động Thiên Đường, Phong Nha','Hoạt động tùy thời tiết; có đường đi bộ/bậc thang.'),
-  act('Di chuyển về Đồng Hới','drive',65,50,'Đồng Hới'),
-  act('Nhận phòng, ăn bánh lọc/đặc sản','hotel',120,0,'Đồng Hới')]),
- day('Vũng Chùa → Quê Bác → Countdown Vinh','Đồng Hới','Vinh','Vinh','07:00',330,'Ngày quan trọng: dâng hương, về nguồn và đón giao thừa.',[
-  act('Ăn sáng cháo canh Đồng Hới','food',35,0,'Đồng Hới'),
-  act('Đi Vũng Chùa – Đảo Yến','drive',80,75,'Vũng Chùa, Quảng Trị'),
-  act('Viếng mộ Đại tướng Võ Nguyên Giáp','visit',70,0,'Mộ Đại tướng Võ Nguyên Giáp, Vũng Chùa','Ưu tiên giữ điểm này khi thay đổi lịch; xác nhận giờ thăm viếng.',{must:true}),
-  act('Di chuyển đến điểm ăn trưa Hà Tĩnh','drive',125,125,'Cẩm Xuyên, Hà Tĩnh'),
-  act('Ăn trưa và nghỉ','food',65,0,'Hà Tĩnh'),
-  act('Đi Nam Đàn – Nghệ An','drive',95,100,'Kim Liên, Nam Đàn, Nghệ An'),
-  act('Thăm quê ngoại Hoàng Trù và Làng Sen','visit',100,0,'Khu di tích Kim Liên, Nam Đàn','Ưu tiên giữ điểm này; xác nhận giờ thăm viếng.',{must:true}),
-  act('Di chuyển về thành phố Vinh','drive',40,30,'Vinh, Nghệ An'),
-  act('Nhận phòng, ăn súp lươn, nghỉ ngơi','hotel',150,0,'Quanh Quảng trường Hồ Chí Minh, Vinh'),
-  act('Countdown tại Quảng trường Hồ Chí Minh','event',200,0,'Quảng trường Hồ Chí Minh, Vinh','21:00–00:20, pháo hoa tầm cao mới là KẾ HOẠCH DỰ KIẾN, chưa xác nhận cuối cùng.',{fixedTime:'21:00',must:false})]),
- day('Vinh → Ninh Bình, nghỉ sau giao thừa','Vinh','Ninh Bình','Ninh Bình','11:30',220,'Khởi hành muộn, tránh lái xe khi thiếu ngủ.',[
-  act('Di chuyển về phía Bắc','drive',160,165,'Thanh Hóa'),
-  act('Nghỉ giải lao','rest',25,0,'Thanh Hóa'),
-  act('Lái tiếp đến Ninh Bình','drive',50,55,'Ninh Bình'),
-  act('Nhận phòng và nghỉ','hotel',120,0,'Ninh Bình'),
-  act('Ăn tối nhẹ, khám phá tùy sức','food',80,0,'Ninh Bình')]),
- day('Tràng An → Hà Nội, kết thúc chuyến đi','Ninh Bình','Hà Nội','', '08:30',105,'Có thể bỏ tham quan và về Hà Nội sớm nếu thời tiết xấu.',[
-  act('Tham quan Tràng An nếu trời đẹp','visit',180,0,'Khu du lịch sinh thái Tràng An, Ninh Bình','Tour thuyền phụ thuộc thời tiết và sức khỏe.'),
-  act('Ăn trưa dê núi, cơm cháy','food',90,0,'Ninh Bình'),
-  act('Lái xe về Hà Nội','drive',120,105,'Hà Nội')])
+function seed(){return {version:5,startDate:'2026-12-31',hotelPicks:{},prepChecklist:{done:{},custom:[]},days:[
+day("Trưa Hà Nội → Vinh, đón giao thừa 2027","Hà Nội","Vinh","Vinh","12:00",300,"Đến Vinh khoảng 17:00–19:00 nếu đường thuận. Nhận phòng trước 19:00, ưu tiên đi bộ tới Quảng trường Hồ Chí Minh. Countdown 21:00, pháo hoa dự kiến 00:00–00:20 ngày 01/01.",[act("Rời Hà Nội, đi cao tốc về Thanh Hóa","drive",150,150,"Hà Nội → Thanh Hóa","Cập nhật giao thông trước khi xuất phát; không cố chạy nếu mệt.",{}),
+act("Dừng vệ sinh, uống nước và nghỉ mắt","rest",30,0,"Thanh Hóa","Hai bé cần nghỉ chân sau khoảng 2–2,5 giờ.",{}),
+act("Chặng Thanh Hóa → TP Vinh","drive",145,150,"Vinh, Nghệ An","Khoảng cách ước tính; nếu tắc cao tốc cần cập nhật ETA.",{}),
+act("Nhận khách sạn và nghỉ một chút","hotel",55,0,"Trung tâm Vinh","Ưu tiên khách sạn có chỗ đỗ ô tô, có thể đi bộ tới quảng trường.",{}),
+act("Ăn tối sớm đặc sản Vinh","food",65,0,"Trung tâm thành phố Vinh","Gợi ý súp lươn, bánh mướt hoặc món bé dễ ăn.",{}),
+act("Thư giãn, mặc ấm và chuẩn bị cho hai bé","rest",85,0,"Khách sạn ở Vinh","Cho trẻ nghỉ trước khi ra quảng trường; chuẩn bị áo ấm và bảo vệ tai.",{}),
+act("Đi bộ tới khu vực Countdown","visit",30,0,"Quảng trường Hồ Chí Minh, Vinh","Có thể có rào chắn, phân luồng và đông người; dự phòng về sớm nếu bé mệt.",{}),
+act("Countdown Hào khí Nghệ An và pháo hoa","event",200,0,"Quảng trường Hồ Chí Minh, phường Trường Vinh, Nghệ An","Theo kế hoạch công bố: biểu diễn 21:00–24:00, bắn pháo hoa tầm cao DỰ KIẾN 00:00–00:20 ngày 01/01. Có thể thay đổi vì tổ chức/an toàn; ưu tiên sức khỏe trẻ.",{"fixedTime":"21:00","must":true})]),
+day("Quê Bác Kim Liên → Vũng Chùa → Đồng Hới","Vinh","Đồng Hới","Đồng Hới","09:00",240,"Sau giao thừa nên nghỉ đủ trước khi đi. Giữ cả Kim Liên và Vũng Chùa nếu rời Vinh khoảng 09:00–10:00. Khu mộ Vũng Chùa công bố mở cửa chiều 13:30–17:00; trễ giờ nên bỏ bớt điểm phụ.",[act("Ăn sáng, trả phòng, nghỉ đủ sau Countdown","hotel",50,0,"Vinh","Nếu cả nhà thức quá khuya, không rời đi khi người lái thiếu ngủ; ưu tiên an toàn.",{}),
+act("Đi từ Vinh đến Nam Đàn","drive",40,25,"Khu di tích Kim Liên, Nam Đàn, Nghệ An","Đường và km tham khảo.",{}),
+act("Thăm làng Sen, quê ngoại Hoàng Trù","visit",75,0,"Khu di tích Kim Liên, Nam Đàn","Điểm ưu tiên giữ lại; xác nhận lịch mở cửa ngày 01/01.",{"must":true}),
+act("Đi xuống khu vực Hà Tĩnh","drive",70,55,"Hà Tĩnh","Quãng đường ngắn để nghỉ và ăn trưa.",{}),
+act("Ăn trưa, nghỉ và vệ sinh cho trẻ","food",55,0,"Hà Tĩnh","Không kéo dài quá lâu nếu muốn kịp giờ viếng Vũng Chùa.",{}),
+act("Hà Tĩnh → khu mộ Đại tướng Vũng Chùa","drive",95,85,"Vũng Chùa - Đảo Yến, Quảng Trị","Nếu tới quá 16:00 hãy kiểm tra thời gian mở cửa, không lái gấp để kịp.",{}),
+act("Viếng mộ Đại tướng Võ Nguyên Giáp","visit",55,0,"Khu mộ Đại tướng Võ Nguyên Giáp, Vũng Chùa - Đảo Yến","Giờ viếng công bố 07:00–11:30 và 13:30–17:00; kiểm tra lại dịp lễ. Điểm ưu tiên.",{"must":true}),
+act("Vũng Chùa → Đồng Hới","drive",90,75,"Thành phố Đồng Hới","Quãng đường dự kiến, lưu ý ánh sáng giảm sau 17:00.",{}),
+act("Nhận phòng và ăn tối nhẹ","hotel",90,0,"Đồng Hới","Chọn phòng cho 2 người lớn và 2 trẻ; nghỉ sớm sau hai ngày nhiều hoạt động.",{})]),
+day("Đồng Hới → động Thiên Đường → Huế","Đồng Hới","Huế","Huế","08:00",295,"Ngày có hang động và lái xa; Thiên Đường chỉ tham quan nếu thời tiết, đường vào và sức khỏe trẻ phù hợp. Nếu mưa/ngập, bỏ hang và đi thẳng Huế để nghỉ.",[act("Ăn sáng và trả phòng Đồng Hới","food",50,0,"Đồng Hới","Chuẩn bị giày đế chống trượt cho cả nhà.",{}),
+act("Lái tới khu vực Phong Nha/Thiên Đường","drive",90,75,"Động Thiên Đường, Quảng Trị","Kiểm tra tình trạng mở cửa trước khi rẽ vào; chú ý đường đèo/rừng.",{}),
+act("Tham quan động Thiên Đường (nếu mở)","visit",180,0,"Động Thiên Đường, Phong Nha","Có đi bộ, bậc thang; trời mưa lớn hoặc hai bé mệt thì bỏ chặng này.",{}),
+act("Ăn trưa và nghỉ chân","food",60,0,"Phong Nha","Chỉ tiếp tục lái khi người lái tỉnh táo.",{}),
+act("Đi về phía Huế qua Quảng Trị","drive",190,160,"Quảng Trị","Quãng đường chỉ dự tính; cần rà lại tuyến thực tế.",{}),
+act("Nghỉ 25 phút ở khu vực Quảng Trị","rest",25,0,"Quảng Trị","Đi bộ, uống nước, kiểm tra thời tiết.",{}),
+act("Chặng cuối đến Huế","drive",90,60,"Huế","Ưu tiên khách sạn bờ nam sông Hương, hạn chế lái đêm khi mệt.",{}),
+act("Nhận khách sạn và ăn tối tại Huế","hotel",100,0,"Trung tâm Huế","Nếu tới trễ, để Đại Nội cho sáng ngày 03/01.",{})]),
+day("Đại Nội Huế → Đà Nẵng → đêm Hội An","Huế","Hội An","Hội An","08:30",140,"Ngày tham quan chính, không lái quá xa. Tắm biển Đà Nẵng không ưu tiên vào tháng 1; dành thời gian Bảo tàng Chăm, phố cổ Hội An và đèn lồng buổi tối.",[act("Ăn sáng và trả phòng","food",45,0,"Huế","Để hành lý gọn trong cốp.",{}),
+act("Tham quan Đại Nội Huế","visit",125,0,"Đại Nội Huế","Giày đi bộ; có thể rút ngắn nếu trời mưa.",{}),
+act("Ăn trưa ở Huế","food",60,0,"Trung tâm Huế","Thử bún bò hoặc cơm Huế, chọn món phù hợp bé.",{}),
+act("Huế → Đà Nẵng qua hầm Hải Vân","drive",130,105,"Đà Nẵng","Không phải lên đèo khi thời tiết xấu; dừng Lăng Cô nếu thuận tiện.",{}),
+act("Bảo tàng Chăm / cầu Rồng (tùy thời tiết)","visit",75,0,"Bảo tàng Điêu khắc Chăm, Đà Nẵng","Lựa chọn trong nhà khi mưa; không cần cố quá nhiều điểm.",{}),
+act("Đà Nẵng → Hội An","drive",55,35,"Hội An","Gửi ô tô tại nơi được phép trước khi vào phố cổ.",{}),
+act("Nhận phòng, nghỉ chân ở Hội An","hotel",85,0,"Hội An","Ưu tiên khách sạn sát phố cổ và có chỗ đỗ xe.",{}),
+act("Ăn tối, cao lầu và dạo đèn lồng","food",130,0,"Phố cổ Hội An","Nếu mưa hoặc sông nước không an toàn, chỉ dạo khu phố cổ trên bờ.",{})]),
+day("Hội An buổi sáng → Đồng Hới nghỉ đêm","Hội An","Đồng Hới","Đồng Hới","09:00",305,"Buổi sáng ở Hội An, sau trưa quay ra Bắc. Chặng khoảng 300 km cộng dừng nghỉ, nên đến Đồng Hới trước tối. Ngủ Đồng Hới để chia nhỏ quãng đường về Hà Nội ngày mai.",[act("Ăn sáng, trả phòng","food",50,0,"Hội An","Không quá trễ vì còn chặng lái về Đồng Hới.",{}),
+act("Đi dạo, cà phê hoặc mua quà Hội An","visit",95,0,"Phố cổ Hội An","Có thể bỏ nếu trời mưa hoặc trẻ mệt.",{}),
+act("Ăn trưa sớm","food",55,0,"Hội An","Chuẩn bị nước, đồ ăn nhẹ trong xe.",{}),
+act("Hội An → khu vực Huế qua hầm Hải Vân","drive",170,135,"Huế","Ước tính; kiểm tra tình trạng đường và phân luồng.",{}),
+act("Nghỉ giải lao, vệ sinh","rest",25,0,"Huế","Không cố lái liên tục nhiều giờ.",{}),
+act("Huế → Đồng Hới","drive",195,170,"Đồng Hới","Nếu lái chậm cần dự phòng tới sau 19:00.",{}),
+act("Nhận phòng và ăn tối","hotel",105,0,"Đồng Hới","Khách sạn ở đây có thể dùng lại lựa chọn ngày 01/01.",{})]),
+day("Đồng Hới → Hà Nội, kết thúc chuyến 05/01","Đồng Hới","Hà Nội","","07:00",500,"Ngày về dài nhất, khoảng 490–510 km. Dự kiến mất 8–10 giờ cả dừng nghỉ; ưu tiên về an toàn. Ninh Bình chỉ là điểm nghỉ tùy sức, không xếp tour Tràng An dài.",[act("Ăn sáng, trả phòng, xuất phát sớm","hotel",40,0,"Đồng Hới","Kiểm tra lốp, xăng, ETC, đồ trên xe.",{}),
+act("Đồng Hới → Hà Tĩnh","drive",150,150,"Hà Tĩnh","Lái vừa sức, chọn đường phù hợp tình trạng thực tế.",{}),
+act("Nghỉ vệ sinh, ăn nhẹ","rest",25,0,"Hà Tĩnh","Cho trẻ xuống xe vận động.",{}),
+act("Hà Tĩnh → Nghệ An","drive",75,60,"Vinh, Nghệ An","Có thể ăn trưa ở Vinh.",{}),
+act("Ăn trưa và nghỉ tương đối dài","food",65,0,"Vinh","Đổi tài xế nếu có thể.",{}),
+act("Vinh → Thanh Hóa","drive",145,145,"Thanh Hóa","Khoảng cách chỉ ước tính.",{}),
+act("Dừng nghỉ trên đường về","rest",25,0,"Thanh Hóa","Nếu mệt có thể dừng lâu hơn; không đặt hạn chót.",{}),
+act("Thanh Hóa → Hà Nội","drive",145,145,"Hà Nội","Dự kiến về chiều/tối tùy giao thông cửa ngõ Hà Nội.",{})])
 ]};}
 const clone=o=>JSON.parse(JSON.stringify(o));
-function normalize(raw){if(!raw||!Array.isArray(raw.days)||raw.days.length>100||raw.days.length<1)throw Error('Định dạng kế hoạch không hợp lệ hoặc quá nhiều ngày.');if(!/^\d{4}-\d{2}-\d{2}$/.test(raw.startDate||''))throw Error('Ngày khởi hành không hợp lệ.');return {version:4,startDate:raw.startDate,prepChecklist:(raw.prepChecklist && typeof raw.prepChecklist==='object' && !Array.isArray(raw.prepChecklist))?raw.prepChecklist:{done:{},custom:[]},hotelPicks:(raw.hotelPicks&&typeof raw.hotelPicks==='object'&&!Array.isArray(raw.hotelPicks))?raw.hotelPicks:{},days:raw.days.map(d=>{if(!d||!Array.isArray(d.activities)||d.activities.length>100)throw Error('Dữ liệu ngày không hợp lệ.');return {id:String(d.id||makeId()),title:String(d.title||'Ngày tự do').slice(0,180),from:String(d.from||'').slice(0,100),to:String(d.to||'').slice(0,100),overnight:String(d.overnight||'').slice(0,100),start:/^\d{2}:\d{2}$/.test(d.start||'')?d.start:'08:00',km:Math.max(0,Math.min(5000,Number(d.km)||0)),summary:String(d.summary||'').slice(0,750),activities:d.activities.map(a=>({id:String(a.id||makeId()),title:String(a.title||'Hoạt động').slice(0,180),kind:CATEGORIES[a.kind]?a.kind:'visit',duration:Math.max(5,Math.min(1440,Number(a.duration)||30)),km:Math.max(0,Math.min(2000,Number(a.km)||0)),place:String(a.place||'').slice(0,240),note:String(a.note||'').slice(0,1000),must:Boolean(a.must),fixedTime:/^([01]\d|2[0-3]):[0-5]\d$/.test(a.fixedTime||'')?a.fixedTime:''}))};})};}
+function normalize(raw){if(!raw||!Array.isArray(raw.days)||raw.days.length>100||raw.days.length<1)throw Error('Định dạng kế hoạch không hợp lệ hoặc quá nhiều ngày.');if(!/^\d{4}-\d{2}-\d{2}$/.test(raw.startDate||''))throw Error('Ngày khởi hành không hợp lệ.');return {version:5,startDate:raw.startDate,prepChecklist:(raw.prepChecklist && typeof raw.prepChecklist==='object' && !Array.isArray(raw.prepChecklist))?raw.prepChecklist:{done:{},custom:[]},hotelPicks:(raw.hotelPicks&&typeof raw.hotelPicks==='object'&&!Array.isArray(raw.hotelPicks))?raw.hotelPicks:{},days:raw.days.map(d=>{if(!d||!Array.isArray(d.activities)||d.activities.length>100)throw Error('Dữ liệu ngày không hợp lệ.');return {id:String(d.id||makeId()),title:String(d.title||'Ngày tự do').slice(0,180),from:String(d.from||'').slice(0,100),to:String(d.to||'').slice(0,100),overnight:String(d.overnight||'').slice(0,100),start:/^\d{2}:\d{2}$/.test(d.start||'')?d.start:'08:00',km:Math.max(0,Math.min(5000,Number(d.km)||0)),summary:String(d.summary||'').slice(0,750),activities:d.activities.map(a=>({id:String(a.id||makeId()),title:String(a.title||'Hoạt động').slice(0,180),kind:CATEGORIES[a.kind]?a.kind:'visit',duration:Math.max(5,Math.min(1440,Number(a.duration)||30)),km:Math.max(0,Math.min(2000,Number(a.km)||0)),place:String(a.place||'').slice(0,240),note:String(a.note||'').slice(0,1000),must:Boolean(a.must),fixedTime:/^([01]\d|2[0-3]):[0-5]\d$/.test(a.fixedTime||'')?a.fixedTime:''}))};})};}
 let state;
-try{const saved=localStorage.getItem(planStorageKey);state=saved?normalize(JSON.parse(saved)):(embeddedPlan?normalize(JSON.parse(embeddedPlan.textContent)):seed());}catch(e){try{state=embeddedPlan?normalize(JSON.parse(embeddedPlan.textContent)):seed()}catch(again){state=seed()}}
+try{
+  const saved=localStorage.getItem(planStorageKey);
+  if(saved)state=normalize(JSON.parse(saved));
+  else if(embeddedPlan)state=normalize(JSON.parse(embeddedPlan.textContent));
+  else{
+    // Keep the former itinerary as a backup under its old key; transfer preparation
+    // and hotel choices but not old dates/days to the new 31/12 route.
+    state=seed();
+    try{
+      const previous=JSON.parse(localStorage.getItem(LEGACY_STORE)||'null');
+      if(previous&&typeof previous==='object'){
+        if(previous.prepChecklist&&typeof previous.prepChecklist==='object'&&!Array.isArray(previous.prepChecklist))state.prepChecklist=previous.prepChecklist;
+        if(previous.hotelPicks&&typeof previous.hotelPicks==='object'&&!Array.isArray(previous.hotelPicks))state.hotelPicks=previous.hotelPicks;
+      }
+    }catch(e){}
+  }
+}catch(e){try{state=embeddedPlan?normalize(JSON.parse(embeddedPlan.textContent)):seed()}catch(again){state=seed()}}
 let dialogContext=null,toastTimer=0,draggingDay=null;
 const el=id=>document.getElementById(id);
 const esc=v=>String(v??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
@@ -318,13 +317,13 @@ function countdownState(){
   if(!vinh.length)return {good:false,msg:'Không có đêm nghỉ tại Vinh. Hãy thêm/chỉnh ngày nếu muốn đón giao thừa tại đây.'};
   const correctStay=vinh.some(x=>x.date===DATE_FIXED);
   const correctEvent=countdown<0||addDays(state.startDate,countdown)===DATE_FIXED;
-  if(correctStay&&correctEvent)return {good:true,msg:'Lịch có đêm nghỉ tại Vinh đúng 31/12/2026. Chương trình pháo hoa vẫn cần xác minh.'};
+  if(correctStay&&correctEvent)return {good:true,msg:'Lịch có đêm nghỉ tại Vinh đúng 31/12/2026. Theo kế hoạch công bố có pháo hoa sau 00:00 ngày 01/01; kiểm tra thay đổi phút cuối.'};
   if(correctStay&&!correctEvent)return {good:false,msg:`Bạn có nghỉ tại Vinh ngày 31/12 nhưng hoạt động Countdown lại nằm ngày ${formatDate(addDays(state.startDate,countdown))}. Hãy chuyển hoạt động về đúng ngày.`};
   return {good:false,msg:`Hiện bạn nghỉ tại Vinh từ ${formatDate(vinh[0].date)}; Countdown dự kiến đêm 31/12/2026. Hãy điều chỉnh thời gian ở các điểm trước đó nếu muốn tham dự.`};
 }
 function render(){const days=state.days,stays=stayGroups(),nights=days.filter(d=>d.overnight).length,totalKm=days.reduce((s,d)=>s+(Number(d.km)||0),0),end=addDays(state.startDate,days.length-1);el('startDate').value=state.startDate;el('statDays').textContent=days.length;el('statNights').textContent=nights;el('statKm').textContent=totalKm.toLocaleString('vi-VN');el('statEnd').textContent=shortDate(end);el('heroDates').textContent=`${formatDate(state.startDate)} – ${formatDate(end)}`;el('heroDuration').textContent=`${days.length} ngày · ${nights} đêm`;
   el('stays').innerHTML=stays.map((g,i)=>`<div class="stay-row"><div class="stay-name"><strong>${esc(g.name)}</strong><small>${shortDate(addDays(state.startDate,g.first))} – ${shortDate(addDays(state.startDate,g.last))}</small></div><div class="stepper"><button data-action="stay-minus" data-index="${i}" ${g.nights===1?'disabled title="Xóa ngày tương ứng để bỏ điểm đến"':'title="Bớt 1 đêm"'} aria-label="Bớt một đêm ở ${attr(g.name)}">−</button><span>${g.nights}</span><button data-action="stay-plus" data-index="${i}" title="Ở thêm 1 đêm" aria-label="Thêm một đêm ở ${attr(g.name)}">+</button></div></div>`).join('');
-  const c=countdownState();el('countdownAlert').className='panel side-callout'+(c.good?'':' alert');el('countdownAlert').innerHTML=`<div class="callout-h">${c.good?'✓':'!'} Đêm giao thừa · 31/12</div><p>${esc(c.msg)}</p><p style="margin-top:8px"><b>Quảng trường Hồ Chí Minh, Vinh</b> · Countdown và pháo hoa tầm cao hiện là kế hoạch dự kiến.</p>`;
+  const c=countdownState();el('countdownAlert').className='panel side-callout'+(c.good?'':' alert');el('countdownAlert').innerHTML=`<div class="callout-h">${c.good?'✓':'!'} Đêm giao thừa · 31/12</div><p>${esc(c.msg)}</p><p style="margin-top:8px"><b>Quảng trường Hồ Chí Minh, Vinh</b> · Countdown 21:00–24:00 theo kế hoạch công bố; pháo hoa dự kiến lúc 00:00.</p>`;
   const route=['Hà Nội',...stays.map(s=>s.name)];if(days[days.length-1]?.to&&!route.includes(days[days.length-1].to))route.push(days[days.length-1].to);el('routePills').innerHTML=route.map((r,i)=>`${i?'<span class="arrow">→</span>':''}<a href="#${i===0?'day-0':`day-${Math.max(0,stays[i-1]?.first??days.length-1)}`}" aria-label="Đến lịch ${attr(r)}">${esc(r)}${i>0&&stays[i-1]?` <span class="route-night">${stays[i-1].nights} đêm</span>`:''}</a>`).join('');
   el('dayList').innerHTML=days.length?days.map(renderDay).join(''):`<div class="empty-state">🗺️<b>Chưa có ngày nào</b>Hãy thêm ngày mới để bắt đầu lập lịch.</div>`;
 }
@@ -347,7 +346,7 @@ function openDayEditor(did,newAfter=null){const d=did?findDay(did):day('Ngày t�
 function openActivityEditor(did,aid=null){const a=aid?findActivity(did,aid):act('Hoạt động mới','visit',60);const options=Object.entries(CATEGORIES).map(([key,val])=>`<option value="${key}" ${a.kind===key?'selected':''}>${val[0]} ${val[1]}</option>`).join('');const fields=`<div class="formgrid"><div class="formfield full"><label for="field-title">Tên hoạt động</label><input id="field-title" name="title" value="${attr(a.title)}" required maxlength="180"></div><div class="formfield"><label for="field-kind">Loại hoạt động</label><select id="field-kind" name="kind">${options}</select></div>${field('Thời lượng (phút)','duration',a.duration,'number','min="5" max="1440" step="5" required')}${field('Quãng đường lái xe (km, nếu có)','km',a.km,'number','min="0" max="2000"')}${field('Giờ cố định (để trống nếu linh động)','fixedTime',a.fixedTime,'time')}${textArea('Địa chỉ / tên địa điểm (có liên kết Google Maps)','place',a.place)}${textArea('Ghi chú, điều kiện thời tiết, quán ăn thay thế','note',a.note)}<div class="formfield full"><label class="checkboxlabel"><input name="must" type="checkbox" ${a.must?'checked':''}> Điểm ưu tiên giữ lại trong hành trình</label></div></div><p class="modal-help">Để giờ tự động dịch theo các hoạt động trước, hãy xóa “Giờ cố định”. Mỗi thay đổi thời lượng sẽ cập nhật mốc giờ về sau.</p>`;openDialog(aid?'Chỉnh sửa hoạt động':'Thêm hoạt động',fields,{type:'activity',did,aid});}
 function move(arr,i,j){if(i<0||j<0||i>=arr.length||j>=arr.length)return;[arr[i],arr[j]]=[arr[j],arr[i]];}
 async function copyText(text){try{await navigator.clipboard.writeText(text);notify('Đã sao chép lịch trình.');}catch(e){const ta=document.createElement('textarea');ta.value=text;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy');notify('Đã sao chép lịch trình.');}catch(e){notify('Trình duyệt không hỗ trợ sao chép tự động.')}ta.remove();}}
-function plainSummary(){let s=`ROADTRIP MIỀN TRUNG · ${formatDate(state.startDate)} – ${formatDate(addDays(state.startDate,state.days.length-1))}\n${state.days.length} ngày · ${state.days.filter(d=>d.overnight).length} đêm\n\n`;state.days.forEach((d,i)=>{s+=`NGÀY ${i+1} · ${formatDate(addDays(state.startDate,i))} · ${d.from} → ${d.to}\nNghỉ: ${d.overnight||'Về nhà'} · ~${d.km} km\n`;const c=clock(d);d.activities.forEach((a,j)=>{s+=`${fmtMin(c.acts[j].start)}  ${a.title} (${fmtDur(a.duration)})${a.must?' ★':''}\n`});s+='\n'});s+='*Giờ và km dự kiến; pháo hoa tại Vinh chưa được xác nhận cuối cùng.\n';return s;}
+function plainSummary(){let s=`ROADTRIP MIỀN TRUNG · ${formatDate(state.startDate)} – ${formatDate(addDays(state.startDate,state.days.length-1))}\n${state.days.length} ngày · ${state.days.filter(d=>d.overnight).length} đêm\n\n`;state.days.forEach((d,i)=>{s+=`NGÀY ${i+1} · ${formatDate(addDays(state.startDate,i))} · ${d.from} → ${d.to}\nNghỉ: ${d.overnight||'Về nhà'} · ~${d.km} km\n`;const c=clock(d);d.activities.forEach((a,j)=>{s+=`${fmtMin(c.acts[j].start)}  ${a.title} (${fmtDur(a.duration)})${a.must?' ★':''}\n`});s+='\n'});s+='*Giờ và km ước tính; Countdown 31/12 theo kế hoạch công bố, pháo hoa dự kiến lúc 00:00.\n';return s;}
 function exportHTML(){
   const shareKey=`share-${Date.now().toString(36)}`;
   const safeJSON=JSON.stringify(state).replace(/</g,'\\u003c');
